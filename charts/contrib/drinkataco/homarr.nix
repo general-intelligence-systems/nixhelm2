@@ -1,8 +1,9 @@
 {
   repo = "https://media-servarr.shw.al/charts";
   chart = "homarr";
-  latest = "1.2.0";
+  latest = "1.3.0";
   versions = {
+    "1.3.0" = "sha256-oQR9ODyLGsoBpiadnpN/KgkqtnmMDlgNXgpJCJ5tLFc=";
     "1.2.0" = "sha256-Aki1MI0NETHgGk1keCEV02zheg8xvzG9/GhQAS0kG+M=";
     "1.1.1" = "sha256-ffEadTnFZNNOY1c8gC4mJ/2tycQ33sIqd35rCjPpByY=";
     "1.1.0" = "sha256-rKxne8/n2pj1BaRJMCSwNEnE7SpxKpXX8uXHe/xwiKY=";

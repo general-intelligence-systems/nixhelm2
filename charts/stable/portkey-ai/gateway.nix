@@ -1,8 +1,9 @@
 {
   repo = "https://portkey-ai.github.io/helm";
   chart = "gateway";
-  latest = "1.7.8";
+  latest = "1.7.9";
   versions = {
+    "1.7.9" = "sha256-A0ScDQ+msX6VOB/49u8zts+P1KF4wWGsn3JAbl1ruZI=";
     "1.7.8" = "sha256-/ZHipfhyBCtGmXVYsq53xWyIcUu24gDaKEnHy5+rQ80=";
     "1.7.7" = "sha256-h/9Q1UTVKTmHBXpSfpGIdAIbP7ERgfhEzuWQED+btcE=";
     "1.7.6" = "sha256-eF4LaSqlXG6ESLEG5sIaEyI48l2y/9lXFftW9kHhyrk=";

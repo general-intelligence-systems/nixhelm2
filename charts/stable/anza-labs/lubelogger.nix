@@ -1,8 +1,9 @@
 {
   repo = "https://anza-labs.github.io/charts";
   chart = "lubelogger";
-  latest = "1.4.10";
+  latest = "1.4.11";
   versions = {
+    "1.4.11" = "sha256-FOI/FEStzq9IYqoVmBnonDKfftjMUX/fs616tqA9RKQ=";
     "1.4.10" = "sha256-qKu2NiS56TfW7obcByUBjK22PgUjGou7k9wJOAProuk=";
     "1.4.9" = "sha256-70uKhHxjNfNbrZAqJ9wnWCAUGrtHImCw24rqeSLTjC0=";
     "1.4.8" = "sha256-58doV7lJCow4an17chT7+58zZqJLHocG80GV1CeW0Rc=";

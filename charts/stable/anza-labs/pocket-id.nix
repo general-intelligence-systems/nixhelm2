@@ -1,8 +1,9 @@
 {
   repo = "https://anza-labs.github.io/charts";
   chart = "pocket-id";
-  latest = "2.3.0";
+  latest = "2.3.1";
   versions = {
+    "2.3.1" = "sha256-GdeC/ZAyf4mbkwdSq/S8qy06hFOCEehQVTRPwEJVLMk=";
     "2.3.0" = "sha256-rERUHCZOxNJyohl725+yWrvY/DgqUzCgrfV05H034WM=";
     "2.2.3" = "sha256-hXeKfjykhwEp4Bq8sgsZjP73CM1aZYHTP1AS8RICUfg=";
     "2.2.2" = "sha256-Mye5CaKvAtwb1LB5iT+zFEQfKjNqCHwKdbLwPpkLDY8=";
