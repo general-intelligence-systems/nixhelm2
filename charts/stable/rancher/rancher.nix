@@ -1,8 +1,9 @@
 {
   repo = "https://releases.rancher.com/server-charts/stable";
   chart = "rancher";
-  latest = "2.15.3";
+  latest = "2.16.0";
   versions = {
+    "2.16.0" = "sha256-1NLwy05r3xp5ffpBajdYMFlPox7qBCg6dkqanOPISbc=";
     "2.15.3" = "sha256-NDiIxmQhqfVma1Ys3+ynUdY9qZTtvnsbNnUvj/z17NQ=";
     "2.15.2" = "sha256-hVy5vpVPZaMbmox396684SXC13l0JSV9IdNeM4CBasg=";
     "2.15.1" = "sha256-iqXTcu1QV2lLAtd2XB21Be6pJNaayL7B1+QHgsgPFtQ=";

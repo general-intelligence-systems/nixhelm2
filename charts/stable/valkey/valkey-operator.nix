@@ -1,8 +1,10 @@
 {
   repo = "https://valkey.io/valkey-helm";
   chart = "valkey-operator";
-  latest = "0.9.0";
+  latest = "0.10.1";
   versions = {
+    "0.10.1" = "sha256-0nE0lzbne0zNRSPtP3uPNkgkLKeiqNPY958KI/fYkaE=";
+    "0.10.0" = "sha256-FteL0hvV5p7lra5O3fL62HZ0jBXIntUAafXGwKzF6lE=";
     "0.9.0" = "sha256-SoxsOr6+T3H93PS+9Ose7iEeQVnBbY8sRkI0cRaoRDM=";
     "0.8.0" = "sha256-ZI1zOYUQ4Tim3ZAz/uPZ2ugDDXhGXegDRlTGog5rx28=";
     "0.7.0" = "sha256-EbBMwxR4AXmwAewS2E4rtCIguAgAkyq3ethoysZ79i0=";
