@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "valkey";
-  latest = "2.4.2";
+  latest = "2.4.3";
   versions = {
+    "2.4.3" = "sha256-Ud6DORKdO6FQyNR59HZTRWdG1P7E543y+MqTV7q1Ns4=";
     "2.4.2" = "sha256-Llqow5DjVM7acepgbyssUlQjyM1jSnN0S8vP3nTG7tQ=";
     "2.4.1" = "sha256-6NQkp1VrWvHGz/M57ca+2k2pyyz6TqvG3Qg9ZUVclHc=";
     "2.4.0" = "sha256-D/qCDPNpLmx6ODWN0Mm4pbMRq1Xi4ZSCdDlLgxTM4cI=";

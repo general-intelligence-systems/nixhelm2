@@ -1,8 +1,9 @@
 {
   repo = "https://helm.ngc.nvidia.com/nvidia";
   chart = "dps";
-  latest = "0.10.1";
+  latest = "0.11.0";
   versions = {
+    "0.11.0" = "sha256-To9BSqy12TvwSDGtLeXMnKEhMyIDZek6eFEmIYqemDU=";
     "0.10.1" = "sha256-H65Dyjbv4I01WGS+u3QN0yobgSk6sm0x3zU0TAB8Zc8=";
     "0.10.0" = "sha256-P8JrxgEHw3VGHm+nu1UPxV+d6Zuoz82+CGkl8/oZFrY=";
     "0.9.1" = "sha256-5YT14L1i1nzQnb63QXdZLe7q0fJXDx3vjKUhtA8yE3E=";

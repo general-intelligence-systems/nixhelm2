@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "redis";
-  latest = "2.5.1";
+  latest = "2.5.2";
   versions = {
+    "2.5.2" = "sha256-TBlSwktJHdnYnrWBG44cUf1eBR9HM+1ZfMr9R30vY+o=";
     "2.5.1" = "sha256-CUPchz1nrUJs4XmWF2BSwa8uQKE6QmY10vvCLemrhtU=";
     "2.5.0" = "sha256-BL+45097km674wS5xIYyJR3/el1S//XjQWxwqKqZCHY=";
     "2.4.9" = "sha256-/InPXnRZBZsg5v7rd0ZWTXdqa1lZNMj+gGNmsT/B5XI=";

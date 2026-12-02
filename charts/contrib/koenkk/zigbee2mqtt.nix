@@ -1,8 +1,9 @@
 {
   repo = "https://koenkk.github.io/zigbee2mqtt-chart";
   chart = "zigbee2mqtt";
-  latest = "2.14.3";
+  latest = "2.14.4";
   versions = {
+    "2.14.4" = "sha256-1Fu+bqWajRAjFqFzYVZ6WQXaBZnRYVBWalQThWztcsg=";
     "2.14.3" = "sha256-qQGdX03hX0Fa/CfWBvzr58ykSLp2iZZkZ3DvaJXLY8U=";
     "2.14.2" = "sha256-YcFikSSeskw+HoM+GJEReGFR1zD9a88MpIz6YQMqELg=";
     "2.14.1" = "sha256-nny/wtSUjfW0D5r2zlK9fPoqZvKiNMkMpzGixSYIUFk=";

@@ -27,6 +27,7 @@
     "1.9.0-rc2" = "sha256-2I9pR/aDC/OexFWqgcMijhTyD5t0Vt9t6ii0jLquiwY=";
     "1.9.0-rc1" = "sha256-NVD/3RJNHjoh5Jzsq7gAZvdr7xVbCidQ7/zUW/HjkAs=";
     "1.9.0" = "sha256-DDUkqUWHznPVcJZvp8bfpbRgCUpE+M8gbVyQ0ai56b0=";
+    "1.8.19" = "sha256-JdOExy2uMeDrdvnoLOVESeTbPotr5D79L2g+25W4KyA=";
     "1.8.18" = "sha256-MPLaY9s/lHM1lW9+Ds+4+P+FU0t/lLOdpUQuNpSCtc0=";
     "1.8.16" = "sha256-kfAp1GjjJy+HmmdrUQlPwHYwYmRLtorNVWPcH6zMjuo=";
     "1.8.15" = "sha256-FJwyKOrQJmmIM+hMi+kJ30A8DoIOR8fY4F7HjEWxqxc=";

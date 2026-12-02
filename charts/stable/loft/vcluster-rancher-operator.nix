@@ -1,8 +1,11 @@
 {
   repo = "https://charts.loft.sh";
   chart = "vcluster-rancher-operator";
-  latest = "0.0.9-rc1";
+  latest = "0.0.10-rc.2";
   versions = {
+    "0.0.10-rc.2" = "sha256-BGRAC4C3+AKvCjYldRUbNpUEhPmgF9UEmM9jX6xRfQY=";
+    "0.0.10-rc.1" = "sha256-I9q8npOppwI9rrAes0yhUGZnrrfQUrCRbvSc0bsQMeg=";
+    "0.0.10" = "sha256-5m8CUuuG8yQGxuiAeSkV45IZPVm9PEY1I4+bWgUXHUw=";
     "0.0.9-rc1" = "sha256-5t5kfjM+yAZ6X3BWqea+xsZ0zwd3zlDIR1A+EiwZGFU=";
     "0.0.9" = "sha256-B/PLFxnN5UhF6cGNYn/jkyYmXX0Z0XII7RKav/L76Xo=";
     "0.0.8-rc2" = "sha256-nXgsXVcLbkxXw/Z7ALNVGPDoJ5eqvFcoB5MgEC0pFv4=";

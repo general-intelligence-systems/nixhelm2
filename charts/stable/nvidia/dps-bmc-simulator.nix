@@ -1,8 +1,9 @@
 {
   repo = "https://helm.ngc.nvidia.com/nvidia";
   chart = "dps-bmc-simulator";
-  latest = "0.10.1";
+  latest = "0.11.0";
   versions = {
+    "0.11.0" = "sha256-nsuMIM9MKbwtBqqt/G9728laWUldc3fzAbJTjHaJPPc=";
     "0.10.1" = "sha256-F7u4NvQhjgnoa1KlFuSd1pfM9UgKTM9CNJ+TADkLH9M=";
     "0.10.0" = "sha256-1Qfmu2cNpo/nkRwy9hOIkMZiMczAk/6cyItRJ8w8gyY=";
     "0.9.1" = "sha256-L9vfiRL9DvVnnGfVgFea2hmv+s2NwaKTTLq8l3p0sQ4=";

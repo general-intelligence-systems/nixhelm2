@@ -1,8 +1,10 @@
 {
   repo = "https://charts.sysdig.com";
   chart = "sysdig-deploy";
-  latest = "1.123.5";
+  latest = "1.124.0";
   versions = {
+    "1.124.0" = "sha256-ZEt0ebEXxxt6LsvcAunFlcUy+arDFLAwvrmR8cPTOFo=";
+    "1.123.6" = "sha256-7O8u0AyK5wfIuTfG0Qdgk7kGE/2SOLjCr4n97RWFhNU=";
     "1.123.5" = "sha256-W2IYJC+FmV6tyw0+4xLp0z1/+H9rcDyXB9xMlhPGt60=";
     "1.123.4" = "sha256-W3HmNogBICDOQq/k+049LDWo9lLQKDRH8zv2jmpxTzA=";
     "1.123.3" = "sha256-A6pcVaCsGqBl8alSFcJu+W6bS+ZKeDKg4Cy861HrrR4=";
