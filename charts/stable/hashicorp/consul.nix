@@ -1,8 +1,9 @@
 {
   repo = "https://helm.releases.hashicorp.com";
   chart = "consul";
-  latest = "2.1.0-rc2";
+  latest = "2.1.1";
   versions = {
+    "2.1.1" = "sha256-YEjR9KSmoZhu3jjJRoPPuipUxnnBBFSn/rJOj5qNRdY=";
     "2.1.0-rc2" = "sha256-sI/dl+PLUUw7UUSv2kIrxtHfMViMrZwocwbAusAZbTE=";
     "2.1.0-rc1" = "sha256-b/jtSrTLJnrzrFxbqdhSzYeJXHFMnIMsQHU9IunzGQA=";
     "2.1.0" = "sha256-517Cq2WAwJYBc1MNiquOSvd3P8SK9WXrEytI7HBTSoA=";

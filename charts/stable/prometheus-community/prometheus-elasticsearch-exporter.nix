@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-elasticsearch-exporter";
-  latest = "8.2.0";
+  latest = "8.3.0";
   versions = {
+    "8.3.0" = "sha256-lY/oV8h6XRtjnyghHpbEY9KiLCASnw06fHopyZeZztI=";
     "8.2.0" = "sha256-ZHXrOlsX1apLPXbioZbcDLiNk8+C97XYpPIxoxzDub4=";
     "8.1.0" = "sha256-QzUh1tBVS88sG8ZDfcDAtI2p2/4ngsztVZAUQbqqxtM=";
     "8.0.0" = "sha256-HEk26+C/MoyUWKhHLx0zcp3RGyuaYOtggPB18krTy6g=";

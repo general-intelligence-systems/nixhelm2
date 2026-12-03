@@ -1,8 +1,9 @@
 {
   repo = "https://grafana.github.io/helm-charts";
   chart = "pyroscope";
-  latest = "2.5.0";
+  latest = "2.5.1";
   versions = {
+    "2.5.1" = "sha256-EH2XWrEfs/fEG6xrpn0E7NXEDVJlDcYGZWctbTXcuqc=";
     "2.5.0" = "sha256-4iOwR2uExxMGX8M5hI5NogDQwr0kRnX7kTdQG8hFJ1E=";
     "2.4.4" = "sha256-euJ47DobrWd5IoqswfUEvshNXm3Kei/P4AnxA3YVYKc=";
     "2.4.3" = "sha256-xjIxRK0ev1JwAbHLhWtUV7M8IC9T0mwyhvA5UG7GLJI=";

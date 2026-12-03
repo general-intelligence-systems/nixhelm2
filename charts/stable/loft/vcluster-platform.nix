@@ -54,6 +54,7 @@
     "4.13.0-alpha.3" = "sha256-Mwc/w8efMI53GW2EUql92szTH5BnB2N6ajQsQtP5lg8=";
     "4.13.0-alpha.2" = "sha256-aVVQArtgY0ro0mQ7K9CIjPC83ZbDfCLv6XRf3Ll7ZeI=";
     "4.13.0-alpha.1" = "sha256-CEnuodwB6k9tbqASOkRf80VDJihD/aXMfG7RQy1Moy8=";
+    "4.12.9-rc.1" = "sha256-Xqe0EBuJiAFOcLk1vkGRLJqz44we0Str4/IXoQSaCok=";
     "4.12.8-rc.1" = "sha256-s2fNk6QUWUpzqDu3lEPK7ktacLYcPxDXSHgbkjsIyYI=";
     "4.12.8" = "sha256-5FMh+VLWSNpvXpvEEkZxl9KU7J8DaFZ7fRTd9rIKyJg=";
     "4.12.7-rc.2" = "sha256-OrOEAWXLkl8owt81I/32sslAgPSeNDfrpHajCqdBZYY=";

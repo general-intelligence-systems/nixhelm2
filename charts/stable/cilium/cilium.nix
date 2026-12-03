@@ -1,8 +1,9 @@
 {
   repo = "https://helm.cilium.io";
   chart = "cilium";
-  latest = "1.21.0-pre.4";
+  latest = "1.21.0-pre.5";
   versions = {
+    "1.21.0-pre.5" = "sha256-OuiSKXLriJQjZRAYsp3OhYiUiU/mZfgtBNGk1vW7+ro=";
     "1.21.0-pre.4" = "sha256-yRPylzC2XZFkM6Ge7STFV9ssb6ddQDngOJXwqgn1G7I=";
     "1.21.0-pre.3" = "sha256-MyFvvjGa8CPcnoqvksMfupRa3IVvv6TPCd6F8JAvQbE=";
     "1.21.0-pre.2" = "sha256-t09VSVgfyxKG9N+6Ip8zGwd9U+MRH0vIM9uPUI0UhR4=";

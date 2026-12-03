@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-smartctl-exporter";
-  latest = "0.19.3";
+  latest = "0.20.1";
   versions = {
+    "0.20.1" = "sha256-oZiA3T4zej1mpag2X+nhbib1IV2rJUK4VEUWG3snUnU=";
     "0.19.3" = "sha256-Bxnl8Ob9CxinReFK/r/IJNDnCeECMRsbgxC0JlAiOkc=";
     "0.19.2" = "sha256-21E68tWKmS67SZksRfHxsK7M0qKLocI/cE9K97n8LaA=";
     "0.19.1" = "sha256-2tQd3EEq5MO0pBViLjqm/0q6nEoQpLDg6OfJ768Wz2Y=";
