@@ -1,8 +1,14 @@
 {
   repo = "https://general-intelligence-systems.github.io/kubevirt-helm";
   chart = "kubevirt-operator";
-  latest = "1.9.0-rc.2";
+  latest = "1.10.0-rc.1";
   versions = {
+    "1.10.0-rc.1" = "sha256-J05uC9GCOJA24nr4ue1lZ8ayV63mlv2GUM5FT5o4kJE=";
+    "1.10.0-rc.0" = "sha256-7JT4rstMBJaizZjjqGImml5gcrZEn9UoJCyI3y4ahFE=";
+    "1.10.0-beta.0" = "sha256-lA6i7CuZdVZmad+CD4umKgYUzg56/LiPOll6lg7oVko=";
+    "1.10.0-alpha.0" = "sha256-GafEav5NJ/RTCoiwyRyeS3zuaS7cB4CqT0Q2ANIHaAM=";
+    "1.10.0" = "sha256-8M7LgHEWaNuRM+fM9eG99qOUeowQu/QtXFhMEm6rP5g=";
+    "1.9.1" = "sha256-oWaswMB0+f3v7Y/jN7wN5yeqDxQ74gTZ0KjpDAhQE3o=";
     "1.9.0-rc.2" = "sha256-PFayV9kWFpukgJFuLWs39YLKdyTwg0INBYJSDFWsYmk=";
     "1.9.0-rc.1" = "sha256-rmArcehzQZQ4+kY4HLmOFzdCjeJul5WGCjc2pCwHMHk=";
     "1.9.0-rc.0" = "sha256-9LO1jyBm2BGwylfrYjDn7CuFdgR4CJJA7x0tiExBDBU=";

@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-nginx-exporter";
-  latest = "2.0.0";
+  latest = "2.0.1";
   versions = {
+    "2.0.1" = "sha256-FHjwjshbbk7BDATBffwsAgw9iyK6Buo6Bd/IBjCwFzc=";
     "2.0.0" = "sha256-Y3XEadAHYMmp8VAHcjB11BmLM8/hpDOXOpfYLBk5fks=";
     "1.25.1" = "sha256-yqHA+GHHzgD6IukQiRkByv8Oz+aKYzS80+5RyLNxNbY=";
     "1.25.0" = "sha256-zl8oIa6AONURdQmnDOY2ibzNLklTb51vXyq2vF/fUT8=";

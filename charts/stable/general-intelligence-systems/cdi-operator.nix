@@ -1,8 +1,11 @@
 {
   repo = "https://general-intelligence-systems.github.io/kubevirt-helm";
   chart = "cdi-operator";
-  latest = "1.66.0";
+  latest = "1.67.0-rc.0";
   versions = {
+    "1.67.0-rc.0" = "sha256-xvpoj8Ybxo/b9HQEHmxqrfgfAS2vbDDuZpPyI9DrG4M=";
+    "1.67.0" = "sha256-WI3himGkR9aFrfxx12headIkKeO+LuZVo/6H+tf64XM=";
+    "1.66.1" = "sha256-o2zoTUROcedg/UEYKEr5n+DsrXtER4Apc0eBjTr47PM=";
     "1.66.0" = "sha256-rHOCnysFkDdSVOObycj5wUUqFQS2lEMTpZQiotx9DiU=";
     "1.65.0" = "sha256-kGuYKIKg0CdBhdNBLZ4DMWlRGwcPdAQW3GhaUS6HYmo=";
     "1.64.0" = "sha256-RaWG+30PMu/eGDsEMJDtGSG4s/An2ENQVaNsKm4TdGk=";

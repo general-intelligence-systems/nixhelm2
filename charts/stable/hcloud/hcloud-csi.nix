@@ -1,8 +1,9 @@
 {
   repo = "https://charts.hetzner.cloud";
   chart = "hcloud-csi";
-  latest = "2.24.3";
+  latest = "2.25.0";
   versions = {
+    "2.25.0" = "sha256-k9xg5IfBEPCPlaGHK+0JA7YYRiFpGKgGXD1DcXEPKZ8=";
     "2.24.3" = "sha256-e7yRjk0r+9YAT+NvwoHBvZha3dr+MJVl53Ac0jxRe88=";
     "2.24.2" = "sha256-H06+fSqLBulVWaUxXs8SXhWMza3Ipqrohcfs0zp/tPY=";
     "2.24.1" = "sha256-94tMl03bFuqSSjmomQjkMbdprTTYauqPrwpTNm7jdik=";
