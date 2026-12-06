@@ -1,8 +1,9 @@
 {
   repo = "https://karakeep-app.github.io/helm-charts";
   chart = "karakeep";
-  latest = "0.35.1";
+  latest = "0.36.0";
   versions = {
+    "0.36.0" = "sha256-tUnqVrtRzRc9eT1yuSYpW3ho8MKwsaTHdjK1YU0wCzo=";
     "0.35.1" = "sha256-EVSNnAlAV9RbWw1+GAwdpZSbNpzmcFiFMP4T6aWj/ns=";
     "0.35.0" = "sha256-WnA1krQxS9YZv8QF5PdvegURLuLYBwJ0k3CBDoHrAsU=";
     "0.34.1" = "sha256-xDVdy5hM+INBcUuv68IWHMA2R2PAWJOxLGDdQXuwWg4=";
