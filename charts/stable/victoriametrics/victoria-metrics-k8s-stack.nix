@@ -1,8 +1,9 @@
 {
   repo = "https://victoriametrics.github.io/helm-charts";
   chart = "victoria-metrics-k8s-stack";
-  latest = "0.99.1";
+  latest = "0.100.0";
   versions = {
+    "0.100.0" = "sha256-WConHed13wBuqprp/v6TDxkOQZtVErTnSx3honPM1cI=";
     "0.99.1" = "sha256-7U64bg8yFwTIM6AtmLmVrAjlK/TueULhsscZWTS2DQc=";
     "0.99.0" = "sha256-X/FrPJK5L4VVdNfKmemEraHgEAIF/b7n/esN5NmxENk=";
     "0.98.1" = "sha256-WKnsSsxAbVH8XMpzMgK/vZrnjf+XJrDP0WXthScn9JU=";

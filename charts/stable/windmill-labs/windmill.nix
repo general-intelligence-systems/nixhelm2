@@ -1,8 +1,17 @@
 {
   repo = "https://windmill-labs.github.io/windmill-helm-charts";
   chart = "windmill";
-  latest = "4.0.349";
+  latest = "4.0.358";
   versions = {
+    "4.0.358" = "sha256-eL9Ntn/LydH/OMca5DSyKF4ob2kJcJLEurGZXRv4Rlk=";
+    "4.0.357" = "sha256-2jdfY6dG/l2rGVsJKSMCyOjEUfQr1cQ3ejBfIpYKTcA=";
+    "4.0.356" = "sha256-8srYukE3HQPB2EV6/1PexSeM6qwcE9nnHhyOz50oSKA=";
+    "4.0.355" = "sha256-qxQFI8IyT9Lw84cEMFgllxF088K0YIc7otC9YU/cvW8=";
+    "4.0.354" = "sha256-XQkufus5CQU7/bA2FhbYAqAsKXpA7elldIk+I5nSdQo=";
+    "4.0.353" = "sha256-mGmKTYHTgFbENfDUoBzBz/OtFIFXa6oGQUAI7Jb0wGE=";
+    "4.0.352" = "sha256-gWn75oIdxx8uXWwnNSY8s95+OOrCymh/MTeqUUq4bC4=";
+    "4.0.351" = "sha256-Er5uJPLoIMdOrNX7gCQbEEaej2jdfsX/q5aO9pPdcqg=";
+    "4.0.350" = "sha256-lpVXoL/pXgsAMW1iV/AANz5bInTsuecIVv+FuNVSWic=";
     "4.0.349" = "sha256-WIROVh2TRW4k1+iw1mCtpfix/kXEVueotE10mZAQvyA=";
     "4.0.348" = "sha256-5n1dBERoxFzIrMOYPxM/z/8aWjYNpLwUwtE/GQG54ZU=";
     "4.0.347" = "sha256-ziYqGetvTLbqU1LEbhnTlyQZ6gWMTRoZvRJzoFel3Jc=";

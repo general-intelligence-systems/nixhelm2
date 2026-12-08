@@ -1,8 +1,10 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-yet-another-cloudwatch-exporter";
-  latest = "0.50.0";
+  latest = "0.52.0";
   versions = {
+    "0.52.0" = "sha256-VGrKwk7rezxJzfpjWZkId/yL2TIKX/wMBy0aNLQHqtU=";
+    "0.51.0" = "sha256-hce9kILTv2K+wkOj6yeDnluJW61h2m7HTQYbT9jwCIU=";
     "0.50.0" = "sha256-N9efUeov1hHf7EYywwuEIcERb96QtTOqsHQerJlkqc8=";
     "0.49.0" = "sha256-AR96OYrtEq46AtPZahDqJPOiz57+Fk0ciYIfwyb6tiM=";
     "0.48.0" = "sha256-Yufs9GLwHnm23wlRRMH/hoq/Hr2gzgyEoGrqlfEGErc=";

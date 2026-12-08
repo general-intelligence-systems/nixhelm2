@@ -1,8 +1,9 @@
 {
   repo = "https://kiali.org/helm-charts";
   chart = "kiali-operator";
-  latest = "2.35.0";
+  latest = "2.36.0";
   versions = {
+    "2.36.0" = "sha256-Hlp5c6+S/WzQbvOMX3hwC1JOsbnDdtLhOL53+KtbotM=";
     "2.35.0" = "sha256-HnMR6WNdMOdCclrgd2Bc9/EPt0/RWRKT4oEzn3u1iGQ=";
     "2.34.1" = "sha256-x21w9A/h6ibF72BElPQ9Q27Z7JAsBhlbQJrpZhhEsmU=";
     "2.34.0" = "sha256-YtJRDsRZy6ClVjCQlqz5jfcBqMnYO8K78sFnZzbXGao=";

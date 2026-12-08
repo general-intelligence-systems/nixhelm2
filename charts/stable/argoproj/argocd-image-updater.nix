@@ -1,8 +1,9 @@
 {
   repo = "https://argoproj.github.io/argo-helm";
   chart = "argocd-image-updater";
-  latest = "1.5.0";
+  latest = "1.5.1";
   versions = {
+    "1.5.1" = "sha256-wB8RWpD9Zm2XrVIqpLn54WmhKEKUstq08Tr4CJQ0CGU=";
     "1.5.0" = "sha256-s25aSjMHwsUftEUK5ZeyiUMPTQGlBwWeH2bugYXLUxg=";
     "1.4.2" = "sha256-1XIP944dzOffUkWjcXs++PeF+hfzcM5AT1zl/47ewNU=";
     "1.4.1" = "sha256-AtS/K11tnsXwc1z9h8Du3TkPV1j0mwJJEq0P4jS2+Dw=";
