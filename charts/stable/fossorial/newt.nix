@@ -1,8 +1,9 @@
 {
   repo = "https://charts.fossorial.io";
   chart = "newt";
-  latest = "1.7.0";
+  latest = "1.8.0";
   versions = {
+    "1.8.0" = "sha256-f7tAqWx2VejwaZzBhQQxBz/QqD+sf2IRrvhVBnmyuss=";
     "1.7.0" = "sha256-PjMJyAa3TXiMG913pZiLdAs8uUinyJyjucw76sGaFoA=";
     "1.6.1" = "sha256-G4D6RcVcbVqgNmvfB0IfbmW6G2anshpmypJ5RyXLKvU=";
     "1.6.0" = "sha256-R0EF7DRNTkfU23IetK4UpYGukPxcc9qRoDfcVWTS0m4=";

@@ -1,8 +1,9 @@
 {
   repo = "https://ananace.gitlab.io/charts";
   chart = "lemmy";
-  latest = "0.6.16";
+  latest = "0.6.17";
   versions = {
+    "0.6.17" = "sha256-";
     "0.6.16" = "sha256-";
     "0.6.15" = "sha256-";
     "0.6.14" = "sha256-";

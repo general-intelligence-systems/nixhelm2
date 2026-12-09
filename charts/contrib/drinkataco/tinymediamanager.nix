@@ -1,8 +1,9 @@
 {
   repo = "https://media-servarr.shw.al/charts";
   chart = "tinymediamanager";
-  latest = "2.0.0";
+  latest = "2.0.1";
   versions = {
+    "2.0.1" = "sha256-JQwyHhnvevbH/3VZx6tXjf7ORVKQ5mWInExzkqPo6Zs=";
     "2.0.0" = "sha256-IFj9P1yUIdwsXMWPubbddMj3G6h5t45ogzSOCHCv6Zc=";
     "1.9.1" = "sha256-zzO2HzadUReVFw5LMt3fDi+kGTevd/RKkAonrcQOm48=";
     "1.9.0" = "sha256-1ISr8DHwLGscNnY8mwKwjAGtk4Fo6tBjojbwsKi8FYA=";

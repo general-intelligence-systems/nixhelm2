@@ -1,8 +1,9 @@
 {
   repo = "https://ananace.gitlab.io/charts";
   chart = "matrix-synapse";
-  latest = "3.12.43";
+  latest = "3.12.45";
   versions = {
+    "3.12.45" = "sha256-";
     "3.12.43" = "sha256-";
     "3.12.42" = "sha256-";
     "3.12.41" = "sha256-";

@@ -1,8 +1,9 @@
 {
   repo = "https://ananace.gitlab.io/charts";
   chart = "element-web";
-  latest = "1.4.48";
+  latest = "1.4.49";
   versions = {
+    "1.4.49" = "sha256-";
     "1.4.48" = "sha256-";
     "1.4.47" = "sha256-";
     "1.4.46" = "sha256-";

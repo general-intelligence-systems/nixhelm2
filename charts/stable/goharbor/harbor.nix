@@ -1,8 +1,9 @@
 {
   repo = "https://helm.goharbor.io";
   chart = "harbor";
-  latest = "1.19.5";
+  latest = "1.20.0";
   versions = {
+    "1.20.0" = "sha256-a3yvBshuqU7wCqZRl2m0j2NOzDN1rGjbSvckY4vQOuI=";
     "1.19.5" = "sha256-7iozdAIW74vXn5lLa4H77fDGRID/QLsUb4NHW+/6nrA=";
     "1.19.4" = "sha256-dZhyu6uvBVJCaAlrnVUaSA0/aBTRPtCHIwNuJnOFkYI=";
     "1.19.2" = "sha256-NtjutBtN8a7/GMmvdwkRCi+sIZS0kdN5V4IrM1nNXpo=";

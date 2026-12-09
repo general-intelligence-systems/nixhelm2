@@ -1,8 +1,10 @@
 {
   repo = "https://charts.redpanda.com";
   chart = "kminion";
-  latest = "0.20.1";
+  latest = "0.20.3";
   versions = {
+    "0.20.3" = "sha256-CQthwB2vBjiZxmrK2bKCe/M0c/JbxzcrU1pyQOOBQH0=";
+    "0.20.2" = "sha256-+L3LefLPExqyA+0IqcvZXTc+oy2u+8xkPIp66xSgGas=";
     "0.20.1" = "sha256-z0owIiYl9ETHE95NiGFJg8jEd2KgjOdAYGjF+wmfx4M=";
     "0.20.0" = "sha256-HhoONs3pd94qmXOACj4ve1/RugaTICzS4orrbzwlL+E=";
     "0.19.0" = "sha256-V5k/fWpAxshN0Vc6IrjDar1IpoLO7xAWAHVuM/8RtmE=";
