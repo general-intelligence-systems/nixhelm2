@@ -1,8 +1,10 @@
 {
   repo = "https://charts.sysdig.com";
   chart = "cluster-shield";
-  latest = "1.26.5";
+  latest = "1.28.0";
   versions = {
+    "1.28.0" = "sha256-gF8yKhPpQYBblxVKWxCMb2sxMrlyKA/1NDCK2C8xfEw=";
+    "1.27.0" = "sha256-FG4X0iYvpcoie3vnYv2dKxOtAkas5tRsmOAerNvzL70=";
     "1.26.5" = "sha256-3Nu4xiP5bpUXKUMtkvnLcw9iTPC12h70nUnQt82zXXI=";
     "1.26.4" = "sha256-eOlTUQ5V7lLGUPeJMGyNXwhbmIzhD3D3Ej0hbIrrATU=";
     "1.26.3" = "sha256-q8DTehD0dWovSx0CJD9/PXf/2ZAvIt6bvPDF6yof430=";

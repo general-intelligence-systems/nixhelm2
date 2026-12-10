@@ -1,8 +1,9 @@
 {
   repo = "https://grafana.github.io/helm-charts";
   chart = "synthetic-monitoring-agent";
-  latest = "2.0.2";
+  latest = "2.0.3";
   versions = {
+    "2.0.3" = "sha256-CBEFFNR1hRGbDbwT/l8RRuK1+Xxy9YHA8eLEQUwAUBc=";
     "2.0.2" = "sha256-W21oC8kFnj3wI+lSwk3Z4YM1Vfx17vBc1t3rVr7GPI8=";
     "2.0.1" = "sha256-uBpetp4H1pHCz/OYMDpMThGYNZ7yLkpbACpabJj+U+Y=";
     "2.0.0" = "sha256-jJxPQ78PmBi0ENpx7YnNQhylujmLY+mFO2Qmd9tV/4w=";

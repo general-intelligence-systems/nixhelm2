@@ -1,8 +1,9 @@
 {
   repo = "https://grafana.github.io/helm-charts";
   chart = "alloy";
-  latest = "1.16.0";
+  latest = "1.16.1";
   versions = {
+    "1.16.1" = "sha256-iCTw7vQFdiEtKtfcTPwI/+ZCPnaDVM4Fe3FAbRcqEHs=";
     "1.16.0" = "sha256-77lch1JFrzxzqTtQMx387OfNVz1feI2TR0inQcnBdHo=";
     "1.15.0" = "sha256-LsyWwFAEzAGkWrI8s5AZStUlnsnQK0K/FI1EaNATqqM=";
     "1.14.4" = "sha256-qwE4Wq4U1OANGfCsxSuDWcsQv+qFZjxnkYCbgv8c67A=";

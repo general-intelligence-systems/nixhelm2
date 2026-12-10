@@ -72,6 +72,7 @@
     "v2.3.0" = "sha256-IJUWwAonKpxFtEejmPNsR4FTIxPwJiE9tmGkRD7+zkM=";
     "v2.2.6" = "sha256-8fHezlu7LzAfjmkBDtLcD6bVPsTeD/C+SdAunx9nFVg=";
     "v2.2.5" = "sha256-is47D1RqiDb5M8yAwCjgV+cnVm+KDjUAlDhi8OJ+lqE=";
+    "4.22.4" = "sha256-t8T03oghj2NWrNxF4KAyJXbX176qEukOvfMlaRYZO0k=";
     "4.22.3" = "sha256-Ddxu+bV3mTR88PnkseeaoMz3HDk2J1UVvCDIcsSAPyo=";
     "4.22.2" = "sha256-ZO3uNQOl7/YZ2lNveNsYDrsxGe8EsAqg6Gj8MRAnIEM=";
     "4.22.1" = "sha256-3JRd6MOt8GUbXxmNXMQukRDeIbMshJfuJkqIUySa7dE=";

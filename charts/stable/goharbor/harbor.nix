@@ -9,6 +9,7 @@
     "1.19.2" = "sha256-NtjutBtN8a7/GMmvdwkRCi+sIZS0kdN5V4IrM1nNXpo=";
     "1.19.1" = "sha256-WT9H4f9s21i9VxcIU1zO9Db0TM+ELF95Jc17A+gn7cE=";
     "1.19.0" = "sha256-a0r8vLA4+/B6AREOIYph1Ncpi06QrEYFHY5O5FBQYLM=";
+    "1.18.6" = "sha256-aNYAwkrsQtWw2ukNDG/5flVZHRwW6G9ONVu7rWvs5T8=";
     "1.18.4" = "sha256-90xKxoWBJNXv7ld/91NkzbBRAeUMyr6/tOhfuvX8TkA=";
     "1.18.3" = "sha256-3g/lEl+9ntqXsXLnq4sQO2SudAKntaAPTMC4vQwXiM0=";
     "1.18.2" = "sha256-dJvqpO5t1zPrEBsfYf77FGxbFNpURP/r1asQNF10eCE=";

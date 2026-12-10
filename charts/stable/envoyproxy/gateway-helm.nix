@@ -1,9 +1,11 @@
 {
   repo = "oci://registry-1.docker.io/envoyproxy";
   chart = "gateway-helm";
-  latest = "v1.10.0";
+  latest = "v1.10.1";
   versions = {
+    "v1.10.1" = "sha256-371AmJwh46dUNORcW78OzUzfWgVEOGHqpPHYB4LMMUg=";
     "v1.10.0" = "sha256-D3LJBQwz26qzm4ZejLXtd/JjcgsiNo7aTOaHB3ZJ5lk=";
+    "v1.9.5" = "sha256-O7/OVejJRAVUFZAp52PieyCQRBBdM9aNbZlRLLTwh9I=";
     "v1.9.4" = "sha256-wjjkRv0ghGsUy/WCy6vIb7nVTIQ7I6Hi4QCICwnt3jI=";
     "v1.9.3" = "sha256-GhUlE6282wUn17vj6psJCr64fk7J80ssGKyMN/MXdUE=";
     "v1.9.2" = "sha256-EHnK0AngiF9uEOX3EiV9jl/a+RHSzrP6G3hjLI8pu/k=";
@@ -71,7 +73,9 @@
     "v0.6.0" = "sha256-67Qpmt7PECZhxUcLS4P5zb9gXU3uxItbYLoGlyT/E/8=";
     "v0.5.0" = "sha256-WoYaEfnVcXsg9OY6cS1uijLON2CUCAmxVeL8cPQQtDk=";
     "v0.4.0" = "sha256-QAqBlTR56MCC6IjK3vXKeA0k/6Wgn4aOAF1O8hiroBE=";
+    "1.10.1" = "sha256-GJh+dCM27N2bDIB9aNt86qGw4wyNLPToWSmD570Y9fE=";
     "1.10.0" = "sha256-95udSMlC2Zh1WOUTBMF5zthJMAXkUnyHOw2Tc1kwqJQ=";
+    "1.9.5" = "sha256-oMW6OkIM/oHJLfnudhsmYmxmig7wJ+ZS/dUyiMpVkKA=";
     "1.9.4" = "sha256-4hrrSB2mQNcSmxKDuQNVYhud/PcKJy8yaNr3PdaDB1Q=";
     "1.9.3" = "sha256-HFFZUcwKZSo9NkaoaGLG6XpjJt+yOH2M8OpDjxbFax0=";
     "1.9.2" = "sha256-+UxeWpHs6U0eNdlY+SrnVQofa8615ozvQvL1vCVqOXc=";

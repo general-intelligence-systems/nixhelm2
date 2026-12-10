@@ -1,8 +1,9 @@
 {
   repo = "oci://oci.trueforge.org/truecharts";
   chart = "sourcegraph";
-  latest = "12.0.1";
+  latest = "12.1.0";
   versions = {
+    "12.1.0" = "sha256-fMXELkMgZ71Vqjgqb3NGHvqUEcil9pyacDJXQQzO6j8=";
     "12.0.1" = "sha256-ejOicyZvnGp0s0CnEnmiVm52mAhzrxybUdb66W1nREg=";
     "12.0.0" = "sha256-uiDDIkAwtNGdjLK6k1LgyO+6r89SayUANRrwl+73G0Q=";
     "11.1.4" = "sha256-tkdPnmlr+2E1QC56JyRWk84RECE8ssdkKpxTvunBuog=";

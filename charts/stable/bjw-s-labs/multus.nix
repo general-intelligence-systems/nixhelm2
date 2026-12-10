@@ -1,8 +1,9 @@
 {
   repo = "https://bjw-s-labs.github.io/helm-charts";
   chart = "multus";
-  latest = "1.3.6";
+  latest = "1.3.7";
   versions = {
+    "1.3.7" = "sha256-buvK9pAUvUqsGCk+TH6va9T1r8zBdA4xZkwG9ILwifo=";
     "1.3.6" = "sha256-bNSXhU9OrakreYN65G8xVT8VB4WeiboCY6RiLxllWb4=";
     "1.3.5" = "sha256-0e9jf6U+bRADDdyTNOU+qhYQ2+K/6kw+a3PomES9hBU=";
     "1.3.4" = "sha256-PSYUJP1+jQu1D6serCdrZ+bRggtNwOyH4/fOqayLNz8=";
