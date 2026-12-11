@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "wordpress";
-  latest = "0.16.9";
+  latest = "0.16.10";
   versions = {
+    "0.16.10" = "sha256-8CP9Pm+KmK38peLcotf+9ZFvmKXpiS8FrD1iUS55D3I=";
     "0.16.9" = "sha256-KttpztXe3rmTBXoUAR+NnUzVwhlnCPjTCrwm3KeA3+Q=";
     "0.16.8" = "sha256-5tIhbiGyBxrz+PtRVL8bKD2dj4AN0awmjIsXBC96JGM=";
     "0.16.7" = "sha256-VF8bBr7bzPQA3Xw95e76/hjRjtT++isps4UFWMLP+eM=";

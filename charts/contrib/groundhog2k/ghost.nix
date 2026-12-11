@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "ghost";
-  latest = "0.212.25";
+  latest = "0.212.26";
   versions = {
+    "0.212.26" = "sha256-k8iTXbyky4Ds7DSc8PYdb07KHNa8tCFvfFGQ1a8eKOQ=";
     "0.212.25" = "sha256-yP8Z4tefVRIVNrD1pB4eWmS87I1vqSqzPX8jMCLScJ4=";
     "0.212.24" = "sha256-2LYVOjak31C1PqefEKeBVPR3CKKJViRa4z200IDvSK4=";
     "0.212.23" = "sha256-XiLk7BzpNcbSzuNB88eJW7g8djCmD52X7XTJ2cs+IeM=";

@@ -1,8 +1,9 @@
 {
   repo = "https://sentry-kubernetes.github.io/charts";
   chart = "sentry";
-  latest = "37.0.2";
+  latest = "37.1.0";
   versions = {
+    "37.1.0" = "sha256-BJ/VUcTZPA1kf0y1KOT+gdc6blyj1tv1WYIl6CxuLJ4=";
     "37.0.2" = "sha256-X1WCFe1XrU7S9JdKqfrmjeywQ7ttfT+PX8PPTV9a6Po=";
     "37.0.1" = "sha256-Ljze2n+Aa0amexlbElLrd82AXfX+IiRlRmhXgJK8MhQ=";
     "37.0.0" = "sha256-MclZzU32lAaFUZxeN2+VgsBDoP6M7uDP1YYOV6HS53M=";

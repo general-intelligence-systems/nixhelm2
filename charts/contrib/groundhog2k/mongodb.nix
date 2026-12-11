@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "mongodb";
-  latest = "0.8.5";
+  latest = "0.8.6";
   versions = {
+    "0.8.6" = "sha256-epTNvlyJs0KRWA0485jxWOiQxsSqkC0JDOL1UKEfeIk=";
     "0.8.5" = "sha256-zECjqaroEUvNZh9WHTwshKZ/kvveqIYBswZaLwRgch0=";
     "0.8.4" = "sha256-cFGy947Q4QBcgSaDeKUeUseqcojAs+o7hF+dxxSdUyE=";
     "0.8.3" = "sha256-VX8+v3s6RN8HgGMmV56kPzChtVCEh75XgkTEhiGc9fI=";

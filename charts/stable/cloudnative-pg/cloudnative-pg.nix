@@ -1,8 +1,9 @@
 {
   repo = "https://cloudnative-pg.github.io/charts";
   chart = "cloudnative-pg";
-  latest = "0.29.2";
+  latest = "0.30.0";
   versions = {
+    "0.30.0" = "sha256-mT2oMfbvjdOLjSLaiKTCH8TVpSDAKhzu5M3k9ZPnfDw=";
     "0.29.2" = "sha256-nfPwdOyqivECd60VWJlHBhjqmlZdfHxIGHvceIdlWWA=";
     "0.29.1" = "sha256-tT05kf6EvPOHZ+dwLK54ZmJlQnoSeib/8WirQgfSsd8=";
     "0.29.0" = "sha256-Zo4GX/U1CNWCOHiP01s1WpJQYIQ2KalR3w5qk2Lm0y8=";

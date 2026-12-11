@@ -1,8 +1,9 @@
 {
   repo = "https://victoriametrics.github.io/helm-charts";
   chart = "victoria-metrics-anomaly";
-  latest = "1.12.21";
+  latest = "1.12.22";
   versions = {
+    "1.12.22" = "sha256-qUWoG620fV2lmztpmWqzbprG54XVij3i5RG1wCyS47o=";
     "1.12.21" = "sha256-+uXMMRtzyD/cmkdFd5UgW8+4iZwsyvFMUPEBQEfWcpg=";
     "1.12.20" = "sha256-aXIzPbEaq/RpHhY9WOPwl14gqnxAcAnnx4e8HNyQKN8=";
     "1.12.19" = "sha256-6iuJHvfZtdSt5cv+HO9vdr05i2dK80imh2wk7CL7AEc=";

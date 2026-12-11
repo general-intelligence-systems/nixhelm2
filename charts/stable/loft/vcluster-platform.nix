@@ -6,6 +6,7 @@
     "5.1.0-next.internal.6" = "sha256-sbCPcx7S9iJI2fPufqyEHNQebTAKV2F8fMVwmt5L1kw=";
     "5.1.0-next.internal.5" = "sha256-2j1eMUTZFzq7MUpgEM7sNdA09XY2dxH61ZWrlVDnFQ8=";
     "5.1.0-alpha.0" = "sha256-e+gbTrtkg4EK83aQZjqBvwGm0GMiBmdGh5zOH+lNs4E=";
+    "5.0.1-rc.4" = "sha256-LY7Q5t4fASHRyFLoZdTXaJIo+9qVK/sYITEcq9PRUGQ=";
     "5.0.1-rc.3" = "sha256-L589CgCWfxZ7ib6nq+9oNn5xhXpGuc3b8jyyDYo+NM4=";
     "5.0.1-rc.2" = "sha256-rY/CuMOM9BLBH2u0AYUzLhakPcXtEIaBLJ4NdEN3MWc=";
     "5.0.1-rc.1" = "sha256-Jha/Y2GqAy5YqKrUQoFbhMlZX5sr6Y1ZXjstqkJoUEg=";

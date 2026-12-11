@@ -1,8 +1,9 @@
 {
   repo = "https://charts.jetstack.io";
   chart = "cert-manager-istio-csr";
-  latest = "v0.19.1";
+  latest = "v0.20.0";
   versions = {
+    "v0.20.0" = "sha256-nH/nalkU0v659pea/ro3o0Y7dVnrSZths4+QwPbZp90=";
     "v0.19.1" = "sha256-KVyF0byMTLL+X+sTyfU1IFXsHQcmGoGlUkov9BwtQSw=";
     "v0.18.0" = "sha256-mMO6yJ4AzZfZ4ZL0Guw7NRaClsRe+NTdFWaRc+2Z8dU=";
     "v0.17.0" = "sha256-w0nv8IvUap3Wu6vODzscO5waJ60Mgw5z4D3Gtq58Llk=";
