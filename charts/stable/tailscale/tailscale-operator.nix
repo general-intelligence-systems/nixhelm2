@@ -1,8 +1,9 @@
 {
   repo = "https://pkgs.tailscale.com/helmcharts";
   chart = "tailscale-operator";
-  latest = "1.106.4";
+  latest = "1.106.5";
   versions = {
+    "1.106.5" = "sha256-c8cOQrl7SEKkc0WhmVXl/twhkwQE/YixIrsHtZcASK0=";
     "1.106.4" = "sha256-QnOUl16xCxQ5jbDikw0cACTXDKgPsyaiqRq0MWcDB0o=";
     "1.106.3" = "sha256-WA1SKy8Tm7P3v6jp5Fr3icCy1lw7lyDeU5K9/xopBm0=";
     "1.104.7" = "sha256-VdHfPBayrBhxkIt483tMNBuWOzu2JqscGO1ItpYg74s=";

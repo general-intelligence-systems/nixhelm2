@@ -3,7 +3,7 @@
   chart = "vcluster-platform-head";
   latest = "0.0.0-latest";
   versions = {
-    "0.0.0-latest" = "sha256-2YTuZCTjpHJ2E36Yy9QHHAddFRTLf6p3Y7j8WbKg1F0=";
+    "0.0.0-latest" = "sha256-zPOdBwRHg90su3IB0wrpIEy4+ev9XkKWy/Oi0Dw4Vkc=";
     "0.0.0-ff78b1c" = "sha256-feUMhyiP1rnxB39vihfVm8jx0sqF6htXGXcmZdRkO90=";
     "0.0.0-d8038c1" = "sha256-wQUG2pospu51vbLNLmxzuvmXk0njFeUjLQdoTUuGPlg=";
     "0.0.0-d8f4a9d" = "sha256-bVBcyH0iT64gdjVKO17vM0ztAmNJ1/Zo2CjRL2yQyTI=";
@@ -14,6 +14,7 @@
     "0.0.0-c8d3a3e" = "sha256-CLNi3doCASIzdMJdiwqUxtAKGEHG+BCgDmIIAAWswbM=";
     "0.0.0-bbc6eab" = "sha256-gcB+i73mzv9rab94JDBYhbZ2Rtsu0uSQ6ael9kXyaJI=";
     "0.0.0-b101faf" = "sha256-0rVdXxemhBH/sRbZRIRaFqRhPBQeFs2KIbUJT2yAvDw=";
+    "0.0.0-b2df6cc" = "sha256-jV4uA0vUvNDY5WIv+4mlLEWrfXLwyYtB10VnJGHdUc8=";
     "0.0.0-ae0f7c9" = "sha256-uFMxETUqWXJRm+01P4qV8TZnxQxKnkwgJuNrycSL1gE=";
     "0.0.0-abbca4a" = "sha256-sSl2kyozwDI6qhJtizKe+BvIzxlV8zp0pS4ihjP6Jn4=";
     "0.0.0-a491a5a" = "sha256-qCKulU8jQsOEEUw+e4vmxtFl+Dzb8XRrPDA4W4OqUAA=";

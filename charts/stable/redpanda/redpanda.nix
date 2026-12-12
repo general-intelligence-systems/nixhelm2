@@ -1,9 +1,11 @@
 {
   repo = "https://charts.redpanda.com";
   chart = "redpanda";
-  latest = "26.3.1";
+  latest = "26.3.2";
   versions = {
+    "26.3.2" = "sha256-JEjHrsTJ7gCeG6ZNHRiDgGvr0cQMW4YnkVYcfkeqpnQ=";
     "26.3.1" = "sha256-pa3FVjReM3Zoqakl8HYF2yS0X89k32qFLk/pXOFH7r4=";
+    "26.2.8" = "sha256-ahcBWQ8lYRxc3b/35GBwC9QW9pijBunfVYckuf8jr9U=";
     "26.2.7" = "sha256-q975L7TYBhBwj4OcaEM1UBdTAaiOQr9MfLTZI82m+OM=";
     "26.2.6" = "sha256-GOEBFbkaN+SZdZSkAGNQK76WgaBSfDPirGS8r6emSw0=";
     "26.2.5" = "sha256-w+OUCXK3+2Kg/GrqxuJapJI2csTWzTjXZOq8goTRIA8=";
@@ -11,6 +13,7 @@
     "26.2.3" = "sha256-oqd03SWKK4ngYiXN6DaRudhfvE7/GJzWiRCkxe8zRj4=";
     "26.2.2" = "sha256-XTnjlrFJ0o+0iDfqlxUl+ltoGOTlJ3+Clrt3EoBILIs=";
     "26.2.1" = "sha256-SIAjSPY+e/amVP8OfhUqh+uL9uYQM3z7PkYVhBLViG8=";
+    "26.1.16" = "sha256-0aC63F6LDaTXZb5iFFPd+sJRqQE/321x3kAtKUjGKMY=";
     "26.1.15" = "sha256-zUufoWekSDhuAa29E6sUtv8Vv4axugegiz0knXLfpk8=";
     "26.1.14" = "sha256-0q4lRYRmmzHIjx9ED5b5POMlVsbNfUW5q3aU7ZuzWH8=";
     "26.1.13" = "sha256-GY9QxT4QHHSBTOh4UfvAaG/44ubtIrJTWN3ZcDgjHLA=";

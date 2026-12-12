@@ -1,8 +1,9 @@
 {
   repo = "https://grafana.github.io/helm-charts";
   chart = "cloudcost-exporter";
-  latest = "1.1.20";
+  latest = "1.1.21";
   versions = {
+    "1.1.21" = "sha256-jBvaZjeGCsLo1tTJLjxl44J93TZlyHMvrzIPZEwCJrY=";
     "1.1.20" = "sha256-E3FX8LVo0G8wfO0c1E7BzpnmB++RjnhPPh9WcTtN7kc=";
     "1.1.19" = "sha256-nl592zMpqeC1S1hXG+03XJiup5jGDQV1n3UzLdF6WsE=";
     "1.1.18" = "sha256-vqA2c4cBvswvxEolXEEzuX6W+lBZr9c/Vol2FeQdIrQ=";

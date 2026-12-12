@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-fastly-exporter";
-  latest = "0.15.1";
+  latest = "0.16.0";
   versions = {
+    "0.16.0" = "sha256-lgiz89r441c7YyGn6J6AEPdlWS6AyfBUD0d/eHDWC0Y=";
     "0.15.1" = "sha256-XcjGJ6g6ExpVkakN8IQoMt85Mv56ufy/yf0dCn1cjKI=";
     "0.15.0" = "sha256-7WsT2zZuF+gvGzkhIg7i4WsauD5GSJC28oVRijxSJj4=";
     "0.14.1" = "sha256-LfHygxO2e9S7mBFGyirEmrg5LINZn9M/rkgudts6RD0=";

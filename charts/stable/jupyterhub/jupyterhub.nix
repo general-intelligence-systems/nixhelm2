@@ -180,6 +180,11 @@
     "v0.4.0-0a52e53" = "sha256-P2gSrEHdOQzxgd0gIaS4krYcXFKMmkaynBy4eVLiry0=";
     "v0.4" = "sha256-D19c8nnCAUfVlLSDaYYu+IhmE7FfOSVK9EHdAwGMFUA=";
     "v0.3.1" = "sha256-N8JH137NQyCP2H6OBMRN49T/z+5VjTi9396TktsuS4I=";
+    "5.0.0-beta.1" = "sha256-Fvmdj8s6PNUZ4+HAi2ilFihIyYk4HEdbAW2N7vv+YYM=";
+    "5.0.0-0.dev.git.7660.h54428c56" = "sha256-6KzjyWaT1fwfdUtTh0FuV988pwOnq7KnLx/d7rCAkCY=";
+    "5.0.0-0.dev.git.7659.h031dd2cf" = "sha256-dVmuCQDSE+Y+rLxe9Yf40MWUSQGZcsrt78gEaqz5j5k=";
+    "5.0.0-0.dev.git.7657.h0bd2091e" = "sha256-Wk38GNAcaHgG11jwj2UtKNm0RFMzuPeUW2eMP7oVgVs=";
+    "5.0.0-0.dev.git.7653.h13bce12d" = "sha256-fhYkvmLefNBUwMY63CDJnk4Loa32wPK+Mum1tOc2ni0=";
     "5.0.0-0.dev.git.7651.hc6ddc99a" = "sha256-zfcVtHysxrVWef1WlRk/KnJbNAuDAnPluY5pAhBwcnE=";
     "5.0.0-0.dev.git.7650.hb12eace4" = "sha256-MzH69hiq98DbYHNvyYuaoKfvfdvSqWehbrsbLE1tHl8=";
     "5.0.0-0.dev.git.7642.haa7c046b" = "sha256-zIaEBHi4yv4wZ+YJl6kTQ9kzGeK3pNV6raV2MT+mqio=";
