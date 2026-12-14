@@ -1,8 +1,9 @@
 {
   repo = "https://coredns.github.io/helm";
   chart = "coredns";
-  latest = "1.50.8";
+  latest = "1.50.9";
   versions = {
+    "1.50.9" = "sha256-xjAnDBg9ueS+rtqb5xE/cABupVEyo5PrkyKJeY14Be8=";
     "1.50.8" = "sha256-PfNSjWgmpgs/BJ6HwaEZrT1z3pje7k0/VAaSQGiZsiE=";
     "1.50.7" = "sha256-hotjPKvTR8U5A1dJwbwPTJwBy4dmNGoXU+R7ZMsdnkg=";
     "1.50.6" = "sha256-dbf6vI2mvpXe190x7KVlajvQa7ctTLwrFoGDqYc00qA=";

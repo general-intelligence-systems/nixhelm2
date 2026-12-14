@@ -1,8 +1,9 @@
 {
   repo = "https://media-servarr.shw.al/charts";
   chart = "transmission";
-  latest = "0.21.1";
+  latest = "0.21.2";
   versions = {
+    "0.21.2" = "sha256-a9dgMotdZk8/6QPuQuDLgTizxSEYZMFSyCYndSs/+hU=";
     "0.21.1" = "sha256-w4/e3JTXV7NaM4desEIJWCT5p0xP3xyduL/8b1UEjZM=";
     "0.21.0" = "sha256-I+3OT9N1j7hOCtH5BaIAOKB0gbt5XxDeX27Ta+N3+J4=";
     "0.20.0" = "sha256-SUzv7Ke/jYT1FsE7zoX/jdp5FHnH9UCjYK3Fx0e3kMw=";

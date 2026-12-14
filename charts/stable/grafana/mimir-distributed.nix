@@ -16,6 +16,7 @@
     "6.3.0-weekly.410" = "sha256-ZhjyQ7RC7KdHviCH5SHdvihLBw7h95a/tCZM5zDweUk=";
     "6.3.0-weekly.409" = "sha256-63zJGEPow9QfPyDefOaIuiIqhLPJoziRtcAA7GxFhOc=";
     "6.3.0-weekly.408" = "sha256-kQhMJfeVZRq625mfDxZ1liMzkT6mWAd08zQjyPUE43g=";
+    "6.3.0-rc.0" = "sha256-eK3SzSsfCaQa/7Db0wNxIHufbkvLpFneeKE9Kjl+cHc=";
     "6.2.3" = "sha256-N5Pw0PvmpO6Lo6nH+I6FjPpYZNCSbuYecp4fIgCgbmM=";
     "6.2.2" = "sha256-G99yGF1C7cSmhYkkcBHLjCbc3pKPOHjgfWYxho0VGlI=";
     "6.2.1" = "sha256-IK1yotNlrch2QYqDVyDwoOin3p0mrNExDRIsm5wF6p8=";

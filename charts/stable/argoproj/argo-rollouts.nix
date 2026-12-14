@@ -1,8 +1,9 @@
 {
   repo = "https://argoproj.github.io/argo-helm";
   chart = "argo-rollouts";
-  latest = "2.44.0";
+  latest = "2.44.1";
   versions = {
+    "2.44.1" = "sha256-K7HslciCZq3xyptTL8+9Xt2s8CnN94xcUE84pnQZIK4=";
     "2.44.0" = "sha256-V/+3zrIcL5p8TDImnAhPRLe32oBfXQonQRyzl3+luEs=";
     "2.43.12" = "sha256-FozBAaIQr/spv+bB6E21Z113QyWSl0yqNGrZmaNCnF4=";
     "2.43.11" = "sha256-6S6G5uJpbT3is6JlVQu8zG0UmloKTYJDIAmU+A2pBm8=";

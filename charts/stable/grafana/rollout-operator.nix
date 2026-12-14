@@ -1,8 +1,9 @@
 {
   repo = "https://grafana.github.io/helm-charts";
   chart = "rollout-operator";
-  latest = "0.56.0";
+  latest = "0.57.0";
   versions = {
+    "0.57.0" = "sha256-4w3KRb5g4qZByuWkIqFf4sNSSsmTboUQpgD3ohHKPwA=";
     "0.56.0" = "sha256-dpw4bu2Lw/c/u2sX7zI0hHMD7hqFCt1/T6/bWBpB5i0=";
     "0.55.0" = "sha256-kSR32Qbj2Pt6kCFW+u6IJEfra12EZejnP/9puban/Rg=";
     "0.54.0" = "sha256-Tq826MIc5hriX2oJE79nu2hr6inMkWwwvcJZqA0RVgw=";

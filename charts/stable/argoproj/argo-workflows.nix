@@ -1,8 +1,9 @@
 {
   repo = "https://argoproj.github.io/argo-helm";
   chart = "argo-workflows";
-  latest = "2.0.21";
+  latest = "2.0.22";
   versions = {
+    "2.0.22" = "sha256-Jpiw30+QkvARR6K+b3gfvzXNQjzhgbWjgc2IkwMTx20=";
     "2.0.21" = "sha256-+Ihjcm9kpFk65cN2OtYuHMZ/ZOJdhjzfO8USJWDbD5M=";
     "2.0.20" = "sha256-3z1Jg6lxirQ52lAHMGn8lSqzVadT50iItsUTey4i6/U=";
     "2.0.19" = "sha256-7kVp7rH+jW782Qj/b1nxhBHR1NvUkdmZ8AXBaHAYoXo=";
