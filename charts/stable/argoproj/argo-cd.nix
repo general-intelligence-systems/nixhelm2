@@ -1,8 +1,9 @@
 {
   repo = "https://argoproj.github.io/argo-helm";
   chart = "argo-cd";
-  latest = "10.20.11";
+  latest = "10.20.12";
   versions = {
+    "10.20.12" = "sha256-+X2zrOdw9eE3oh/g+qpLW4SSdpkcQGLB6IrOi2wUfSI=";
     "10.20.11" = "sha256-thHRVmMxKmv6waJ9JaJ4Rg/FJJvRrh+09HgwqSjvdtc=";
     "10.20.10" = "sha256-mmewFmCsO2iLBeeTzrLbuw6c/hYbHzg9XqyY4952ZaY=";
     "10.20.9" = "sha256-SEblvYcHoibUhgVr0CLju3cfH72a68mONPdFFvdkI+g=";

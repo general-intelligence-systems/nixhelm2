@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-snmp-exporter";
-  latest = "9.21.1";
+  latest = "9.22.0";
   versions = {
+    "9.22.0" = "sha256-ktZQVYjOHUG2CAkxHQsKE17dAa5QkzoFyyusRfyxUm8=";
     "9.21.1" = "sha256-i6ah6WhzMNNxKCr65/OkmMgKvf+8nKmO8O5lAfcJcmE=";
     "9.21.0" = "sha256-ZMiNnr95TLaDVKjQlNQeGIibz+IXG7CTgtB47RERCfY=";
     "9.20.0" = "sha256-TPgNmZ3gQYj6EtZ/ocSjT8dBz5/2uzvox0QcR2pdzk0=";

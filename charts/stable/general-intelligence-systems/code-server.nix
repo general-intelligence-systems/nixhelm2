@@ -1,8 +1,9 @@
 {
   repo = "https://general-intelligence-systems.github.io/code-server-helm";
   chart = "code-server";
-  latest = "3.60.0";
+  latest = "3.62.0";
   versions = {
+    "3.62.0" = "sha256-3m91govXdLbGBsRa1DAXU+HBXfuiycSoYpOtHOnfbCw=";
     "3.60.0" = "sha256-wDLnpzMZQ1YBw02EcpcGofCqLJItl3jNSbFvPDdADoo=";
     "3.59.1" = "sha256-7Vpq5Jfvo96+pM8JICAGsIU884R5HvnsGhxq5H5U7UA=";
     "3.58.0" = "sha256-Pv1L8FVR5aGb89GiwNvpywfl0Kd8462JSBxSCtH5tQ8=";

@@ -1,8 +1,9 @@
 {
   repo = "https://vmware-tanzu.github.io/helm-charts";
   chart = "velero";
-  latest = "12.2.5";
+  latest = "12.2.6";
   versions = {
+    "12.2.6" = "sha256-x27SUKl/UN9epiR9deRvPajB3lxbaJe2xKR4qxNGLhs=";
     "12.2.5" = "sha256-+vB0qsxYDd/6Y+hVgsr9VLPd4BhEKvliOnEKOCX2RLg=";
     "12.2.4" = "sha256-ey1kBeNVIIaYNkXHmUIg8eR7QQ6b9GBBrfkqcolwDn4=";
     "12.2.3" = "sha256-gXQfKsfmATZjtUguXMbiJY6fOT0tDrmCsaJ45Sv80Is=";

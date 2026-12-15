@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-operator-crds";
-  latest = "33.0.2";
+  latest = "34.0.0";
   versions = {
+    "34.0.0" = "sha256-dHq1WSrQeeZ2EhjNq3bmfH5h6GP5uAQXWwur/EzPKCU=";
     "33.0.2" = "sha256-3rgBGapyNChFd22x7QBHFM6Hy8gH2e7Kpy9IN+5fefU=";
     "33.0.1" = "sha256-8yDbxEbqcHC+wW3DtSMITaxWH7W1zplYjAaVfJm7vfA=";
     "33.0.0" = "sha256-f7fnq18q2poWFtFVcSuNKUdN+kg5sLkuG2xKovdmnzI=";

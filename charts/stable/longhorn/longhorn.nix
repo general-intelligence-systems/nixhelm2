@@ -1,8 +1,9 @@
 {
   repo = "https://charts.longhorn.io";
   chart = "longhorn";
-  latest = "1.13.0";
+  latest = "1.13.1";
   versions = {
+    "1.13.1" = "sha256-jx/OaVnLb9kAIT1WormuOXZDAr/CbwjfboHRLH+DT00=";
     "1.13.0" = "sha256-5X8BDSqLzw2luLA//s9Jxbw13cJmNYjOjyK3VnthM+0=";
     "1.12.2" = "sha256-NRTDqALskQs+l2mPC4FsA41mVH4b89Gk661EqfW4rIo=";
     "1.12.1" = "sha256-yM9LNanYcs1ffkT9JtjmrHwquu5C9OLyoLDrvG46YRY=";

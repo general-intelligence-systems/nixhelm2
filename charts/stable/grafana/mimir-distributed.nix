@@ -1,8 +1,9 @@
 {
   repo = "https://grafana.github.io/helm-charts";
   chart = "mimir-distributed";
-  latest = "6.3.0-weekly.423";
+  latest = "6.4.0-weekly.425";
   versions = {
+    "6.4.0-weekly.425" = "sha256-84fJKM9f7ZZMjtyir3c1NOBvbu1joVNTpfpHGA21GKw=";
     "6.3.0-weekly.423" = "sha256-biaupVMIFi7vESdFJUtezN5LUJKNAybYqK7dE1cR9zs=";
     "6.3.0-weekly.422" = "sha256-VNTsZ4x3UGy1ZvPxnZHVYYkYhFI8xc2qkVYlqgyK1zM=";
     "6.3.0-weekly.421" = "sha256-Jzhl+GxPycV5OCDfxaUcWW4j+gqR76xaKVjjWPiUYh4=";
