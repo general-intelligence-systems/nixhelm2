@@ -180,6 +180,7 @@
     "v0.4.0-0a52e53" = "sha256-P2gSrEHdOQzxgd0gIaS4krYcXFKMmkaynBy4eVLiry0=";
     "v0.4" = "sha256-D19c8nnCAUfVlLSDaYYu+IhmE7FfOSVK9EHdAwGMFUA=";
     "v0.3.1" = "sha256-N8JH137NQyCP2H6OBMRN49T/z+5VjTi9396TktsuS4I=";
+    "5.0.0-beta.1.git.7668.h222658b4" = "sha256-/FqDiyq4Fiagxy5J4bs+eeNnCsTQb43xRHRBL/GJDrs=";
     "5.0.0-beta.1" = "sha256-Fvmdj8s6PNUZ4+HAi2ilFihIyYk4HEdbAW2N7vv+YYM=";
     "5.0.0-0.dev.git.7660.h54428c56" = "sha256-6KzjyWaT1fwfdUtTh0FuV988pwOnq7KnLx/d7rCAkCY=";
     "5.0.0-0.dev.git.7659.h031dd2cf" = "sha256-dVmuCQDSE+Y+rLxe9Yf40MWUSQGZcsrt78gEaqz5j5k=";

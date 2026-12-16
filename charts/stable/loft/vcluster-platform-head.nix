@@ -3,9 +3,10 @@
   chart = "vcluster-platform-head";
   latest = "0.0.0-latest";
   versions = {
-    "0.0.0-latest" = "sha256-xOaDaQMirpDh4ubFGQfz0bUyBbT0P9uXpRwZAM8aijQ=";
+    "0.0.0-latest" = "sha256-L7B2YlVlV4tF6FfN9Kpv2qKWdYGC9kE/TfBpsvKe+LE=";
     "0.0.0-ff78b1c" = "sha256-feUMhyiP1rnxB39vihfVm8jx0sqF6htXGXcmZdRkO90=";
     "0.0.0-f23facb" = "sha256-IXmatXx6piJrEq5bqZAeO6MpcKpv/O70Co1TeLocvoQ=";
+    "0.0.0-eb33ffb" = "sha256-gdtit51H6Cvm0IYNN6w9ryD5YUQgsItJBq8AyaxAkOE=";
     "0.0.0-d8038c1" = "sha256-wQUG2pospu51vbLNLmxzuvmXk0njFeUjLQdoTUuGPlg=";
     "0.0.0-d8f4a9d" = "sha256-bVBcyH0iT64gdjVKO17vM0ztAmNJ1/Zo2CjRL2yQyTI=";
     "0.0.0-d6d5cd1" = "sha256-JAbebOR+StYXMr2sHSlW4yj4rTQCQH+z9/EA7Pfb5pU=";

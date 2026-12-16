@@ -1,8 +1,9 @@
 {
   repo = "oci://ghcr.io/element-hq/ess-helm";
   chart = "matrix-stack";
-  latest = "26.12.2";
+  latest = "26.12.3";
   versions = {
+    "26.12.3" = "sha256-TpeCO86nwmo4vTZAeXx5fOwaOotei+Yoghbq+vuXPUM=";
     "26.12.2" = "sha256-I/exgTcBo1vhXvacnNWETJ4PO+Viz8AxePdLh1HYEWU=";
     "26.12.1" = "sha256-59qXf5p2eyGK+V+9j3BFtX7TEskX/yXvyJWsBeUZXoU=";
     "26.12.0" = "sha256-4t8vhmEJyYMSEUXeI5xP7MqbU2DY6Ek45kCIY1xXMEQ=";
