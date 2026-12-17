@@ -1,8 +1,9 @@
 {
   repo = "https://hub.jupyter.org/helm-chart";
   chart = "binderhub";
-  latest = "1.0.0-0.dev.git.4013.h6cf29b42";
+  latest = "1.0.0-0.dev.git.4016.h91ac0c9c";
   versions = {
+    "1.0.0-0.dev.git.4016.h91ac0c9c" = "sha256-bJfJZ6hTDLMOC2ZtRP/2q/qUW4D8XpJ37XE4oBZsgl0=";
     "1.0.0-0.dev.git.4013.h6cf29b42" = "sha256-ObisctH5OlzpkK+TP3YAoQcUNJ2+jxPfgJu6RdFF/UE=";
     "1.0.0-0.dev.git.4012.h3af0d6a8" = "sha256-E79PyOx5Rxfe7nHdaAnRVjddruAiZIp2DRCpWs/RPys=";
     "1.0.0-0.dev.git.4007.heb662535" = "sha256-7OHkf0qqRT0G4KUebgdE/FPZuOCF9POW+qzLIl33bwQ=";

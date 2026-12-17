@@ -3,6 +3,6 @@
   chart = "kamaji-crds";
   latest = "0.0.0+latest";
   versions = {
-    "0.0.0+latest" = "sha256-/N1o6eEHppfBCmQpwFLGCpUlZbpTsSbZpnoP4PS0ORQ=";
+    "0.0.0+latest" = "sha256-g9HkEunDwca4Nkx3I0YogBtLIQYHeMnDML2+hn3MQG0=";
   };
 }

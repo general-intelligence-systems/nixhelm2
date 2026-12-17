@@ -1,8 +1,9 @@
 {
   repo = "https://clickhouse.github.io/ClickStack-helm-charts";
   chart = "clickstack";
-  latest = "3.9.0";
+  latest = "3.9.1";
   versions = {
+    "3.9.1" = "sha256-y4/tmt6YM9UC+zXKvCWVAEZ11AAkchzIaf/LUAnkNPg=";
     "3.9.0" = "sha256-SumFyQErN3SZKlDLl2Z0F+u7xKGhWFF3rVlFz0dAIkw=";
     "3.8.0" = "sha256-oZkqJv40rcNy6NyfbXcIuldrGBo//sdAv/e4ip7fxuk=";
     "3.7.0" = "sha256-KJxJJ1Fw3tR264LPfJvDhUqHWJW0HHwWg7pdG66YbVY=";

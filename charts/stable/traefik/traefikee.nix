@@ -1,8 +1,9 @@
 {
   repo = "https://traefik.github.io/charts";
   chart = "traefikee";
-  latest = "4.2.14";
+  latest = "4.2.15";
   versions = {
+    "4.2.15" = "sha256-Yy3p9abc+uv4IEZibfwm3oEbtzMHGK1gxckDANFkz74=";
     "4.2.14" = "sha256-MdmvbM0rlGQqqMoR56jKcowhQicEYDJ1kY4U6i8pFt8=";
     "4.2.13" = "sha256-8Yny5DBs9rt/hHuMOU7VMso1RGQQncODUjLx5NatqOs=";
     "4.2.12" = "sha256-ZZFTqfXPn87fJvTw802l4SwRC7bpVJGKvlyCDMNTa4c=";

@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-node-exporter";
-  latest = "6.0.0";
+  latest = "6.0.1";
   versions = {
+    "6.0.1" = "sha256-84rEB97+NFolyzF0rxdnPAng8ApS0r30OUtEg9BkVmI=";
     "6.0.0" = "sha256-nl9UueXNj/iTijtG+xD5cvbjhKr4NmjUlwvz7j0CXoc=";
     "5.2.0" = "sha256-HAjqBgCQ1dhGWa9/KBP+qQQKFT2qcoQ2VSKMVcEXNi4=";
     "5.1.0" = "sha256-kI+1Xt4sNAxkzWQ7xjUs5G88vJRmMBQDOwsyGlAToLg=";

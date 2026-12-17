@@ -7,6 +7,7 @@
     "0.18.1" = "sha256-Y0/M7I+UNPj1P4tJ2cNNY0yT8UR4zxxVD7O1weyOkL4=";
     "0.18.0" = "sha256-FTJMqdJ7Y2n6+SVaxtUwk7o7kvNeRtd62UMGxTNm930=";
     "0.17.0" = "sha256-7frpbOySkcMw3JvLScd7rjGMPEaYqZGKZwMABvPg7B4=";
+    "0.16.1" = "sha256-KGWDyCWuZqW4Zg9CAuMtqKFXWYRaS06Ow7Sn7nIFGtM=";
     "0.16.0" = "sha256-G6fDc6yrNwcckj3yK7ZGNmEhhDXMJgUR8hMygxm/CUg=";
     "0.15.0" = "sha256-uOiNX1NcDTKLRqP/tbVD0AVuk3DLUD5aEemY0fVV8gk=";
     "0.14.0" = "sha256-K9V4CgRnBlEhPtM1qZirE++LnoMyly4yLUTPfc1NF8I=";

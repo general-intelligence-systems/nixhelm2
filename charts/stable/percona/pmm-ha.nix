@@ -1,8 +1,9 @@
 {
   repo = "https://percona.github.io/percona-helm-charts";
   chart = "pmm-ha";
-  latest = "1.9.1";
+  latest = "1.10.0";
   versions = {
+    "1.10.0" = "sha256-iI65pkezZSB+bc/Yi9oxUtOq8bfR6JHpIu/p3v+RaX8=";
     "1.9.1" = "sha256-fhyuFullg85h0VcE4lUuFKpYusc3ZXatuNG8pK918CQ=";
     "1.9.0" = "sha256-e7nQZe/3Nkm1QfOCCkuJD4JDwclxtUWt7FQSmMrCj1s=";
     "1.8.0" = "sha256-guZPU/RGXwkF7bYBJRAjFcWpP5+BHnP2VatMOWr4scE=";

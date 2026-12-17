@@ -1,8 +1,10 @@
 {
   repo = "https://windmill-labs.github.io/windmill-helm-charts";
   chart = "windmill";
-  latest = "4.0.368";
+  latest = "4.0.370";
   versions = {
+    "4.0.370" = "sha256-uQjH0Mkf1ezwf/jd87Uwtu1waae0MZp7n3BrhbIQ+FE=";
+    "4.0.369" = "sha256-5MwNIhKaGALhEjftNwGQspvrXrsSGcd8LQO54POR9pk=";
     "4.0.368" = "sha256-limw8tUFgZoSe2JQlxquCTz0v0jwHXP+4kJ9sfh6id0=";
     "4.0.367" = "sha256-12eqPvZqa2jJ0GdLjwEz7ojNvFYN3v+ANbT2V4iaa/U=";
     "4.0.365" = "sha256-BkaBUPN0gso+wnhHwMogGso6+T9KWzzD/mNzOtUWZLg=";
