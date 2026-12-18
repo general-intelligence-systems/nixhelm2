@@ -1,8 +1,9 @@
 {
   repo = "https://charts.sysdig.com";
   chart = "agent";
-  latest = "2.12.0";
+  latest = "2.12.1";
   versions = {
+    "2.12.1" = "sha256-W/23AupxMTLH5NrexgmonsOHhBLvIkBDozk5GUi17Mg=";
     "2.12.0" = "sha256-pBQtSMAzPnH4D/tI6RrqRhkHRrLg9Tuo3hu1dzUHZxM=";
     "2.11.7" = "sha256-pzAn8qGJi7vNx9YOPN8zvgePRfjGgtb7cCyuq9EPgo0=";
     "2.11.6" = "sha256-6kqEc6+bE03Je3rZtToGR83fiBAqSxbYi7Wtanrrhpo=";

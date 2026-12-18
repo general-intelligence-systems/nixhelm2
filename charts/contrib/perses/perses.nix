@@ -1,8 +1,9 @@
 {
   repo = "https://perses.github.io/helm-charts";
   chart = "perses";
-  latest = "0.24.1";
+  latest = "0.24.2";
   versions = {
+    "0.24.2" = "sha256-0BdvVipcFCfyCPUty+8DAb7+AtORkUN2se+xb6zYcwE=";
     "0.24.1" = "sha256-8n4hGmIKKeWHvnskalZaviLLeiSBJTi+fdZXdFPbhYs=";
     "0.24.0" = "sha256-ugIMpVLl7xsNV0vdCQpojLVByTi/nIuQkAL8yHuNAxk=";
     "0.23.3" = "sha256-PEp3nP1eRaVhHaql2jnMG11JQJMM5eWYzm7S7Ij5Nyk=";

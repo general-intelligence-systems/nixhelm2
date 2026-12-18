@@ -1,8 +1,9 @@
 {
   repo = "https://charts.sysdig.com";
   chart = "registry-scanner";
-  latest = "1.13.0";
+  latest = "1.14.0";
   versions = {
+    "1.14.0" = "sha256-kuXz2uQRmOHPRKPFGrjEtZwt4NJZyMUoC1l9C3GSHW8=";
     "1.13.0" = "sha256-wRC5JedhspBY5JHmmzRr9z7rF4SsfcXFTw5prNcq2rs=";
     "1.12.2" = "sha256-kjZAHp303R4OyGc+ePgEmRVl6SQ1lA/SjcXZy5Xeq6o=";
     "1.12.1" = "sha256-GukDBIL2fIVYsjnyTowpr8d7ZL/A8cpNj1mWyM9ShHo=";

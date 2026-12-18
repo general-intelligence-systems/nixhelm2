@@ -7,7 +7,9 @@
     "v3.4.7-rc.1" = "sha256-tMPWULU7jOcpAMYGGPLXei2z4M9fEqIkQF7JUeHgwns=";
     "5.1.0-next.internal.6" = "sha256-CYbuazwk4wvmZD6F0VV75IpTgWRwcOoYa5FG29QC9EY=";
     "5.1.0-next.internal.5" = "sha256-VBdm5OuDsafnXL5dTAuC1uOJSpfTiLUhOZfLhIE3th4=";
+    "5.1.0-alpha.1" = "sha256-Ne1fOET5NgGHvru7NiCVoJqDdbs4v4p2SM5Dm3jIwlo=";
     "5.1.0-alpha.0" = "sha256-3jnOic6V6BSxElJ6XfaEEo3fWu4QOyaxfwh70aLYwk4=";
+    "5.0.2-next.1" = "sha256-3WW/Ktoxp0+1tfrc/lrpjePLsIwcxj3PW74B7imF2/c=";
     "5.0.2-next.0" = "sha256-t/LTn3abFn24MmWmTXxkCUf8mzItc3Be0VJzvHTymZI=";
     "5.0.1-rc.9" = "sha256-cn8xMuZb0U7x09TuZm0COww7gcmGZqoStrpltfqFgPs=";
     "5.0.1-rc.8" = "sha256-A3xbmy58dILkzlJKEcR77rrWjVnesGmUPJSBLpi4rKs=";

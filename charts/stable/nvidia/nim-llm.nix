@@ -5,6 +5,7 @@
   versions = {
     "2.1.5-pb7.1" = "sha256-D56l41lpdhOJGblk13dLRl+08QMWJrdFVjymUmoAjmU=";
     "2.1.5-pb7.0" = "sha256-+oIjh7rcSA8H/GJjOQZIog7EVtOHWSmGOriOPffsgRk=";
+    "2.0.4-pb6.13.1" = "sha256-AHXEkzwtrPluXYGXAa+i3En3Dve2BaHZeuV4y5JUirg=";
     "2.0.4-pb6.13" = "sha256-Uzz15dVKSqvdQGUosQav++skliZ9zmj2nvBWxzS4TDs=";
     "2.0.4-pb6.12.1" = "sha256-0fC9Kx/BUay0zKg7y4qszfFhWYW8M+58JmtMdhCsU5c=";
     "2.0.4-pb6.12" = "sha256-3myd2lZ5E0YO7fwoH3dU2T49piatyDJ7HbjePP/zeH0=";

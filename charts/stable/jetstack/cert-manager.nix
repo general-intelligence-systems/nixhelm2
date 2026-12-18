@@ -5,6 +5,8 @@
   versions = {
     "v1.22.0-beta.0" = "sha256-nT9AwsuK9BbOXAqiJdONU93hBq2aGrQfBWPxPsZfiTY=";
     "v1.22.0-alpha.0" = "sha256-L2nJc5TrBlOtRI5ZC1eYNbN1La9U9/w5QT/b8RithQw=";
+    "v1.22.0" = "sha256-Migqd3rWpXGZYNyXkod1IL+iCd1TROJ/ZChg8ovRkwE=";
+    "v1.21.4" = "sha256-XFx7ye+BGS6ltOPzLPXRUkVX05wmuG708+vZZCl1CuI=";
     "v1.21.3" = "sha256-nsZ5OLKYHYszOvYbP89T4mtPb13rfM2j3k6hFrs3Ohc=";
     "v1.21.2" = "sha256-c6VuFyjt1smfHzEIJhjDJZ0nmna369PUvcVHXCRC00o=";
     "v1.21.1" = "sha256-wnEB8/PiNJ+0qecEMWEFv3tSrXO4yCV9NJjvfy9qStw=";

@@ -4,6 +4,7 @@
   latest = "3.4.0-rc.0";
   versions = {
     "3.4.0-rc.0" = "sha256-06w4NK2OLEjiJfQUoMQ+xb4s7t9Iy10WgvHLoYr8rs0=";
+    "3.3.3-rc.1" = "sha256-ZtyO/4Woq+wAml71KduhsKoi/JrFMLYzzVfaAQkAU7E=";
     "3.3.2-rc.3" = "sha256-/G5DKK9oL7y7o1SVXvHO//xLBykeYriA7XKeBhlEzEs=";
     "3.3.2-rc.2" = "sha256-OblKQ36m7q4OWAEV/DKk0BlNOzuIE3wZ9+quLvNBhD0=";
     "3.3.2-rc.1" = "sha256-Zf16xjfCYzdPbWAJfrhFxv+BspNe0ajMxdS08Z9RPUQ=";
@@ -32,6 +33,7 @@
     "3.3.0-rc.1" = "sha256-oNJlZbyPXvL/3CyJKqz3w6TEFCQaNe1mWJqJ+kHtClU=";
     "3.3.0-rc.0" = "sha256-bII9eJI1HwOlQEoD8SesR+lqMmCcdEyAFDlRs3gIIo4=";
     "3.3.0" = "sha256-TrYisvsKPy6qnf71fD+CcA3+pK8Rir/mpDE1BSjIZRQ=";
+    "3.2.5-rc.1" = "sha256-QbELMnLFpsu1ukMkZHsCEoaIROsrtm/+LH7VV7IzcBU=";
     "3.2.5-rc.0" = "sha256-CseaxBNPLcN1gla1QTbNxw/fZZPogmE8JGe8YGLCIBk=";
     "3.2.4" = "sha256-jdSJL4uBHM/TZycktiOPEkdFNcnwYd5VVdzaEZtmRAk=";
     "3.2.3" = "sha256-fb3PDqT7rOEaVAF8VkaX188GJuR8AVgLDxOBoP7ETsE=";
