@@ -1,8 +1,9 @@
 {
   repo = "https://charts.signoz.io";
   chart = "signoz";
-  latest = "1.1.1";
+  latest = "1.1.2";
   versions = {
+    "1.1.2" = "sha256-pEkjz5V5vjuvMEJfNvLvatBY4pL5eRPTEXbZ3JCmGh4=";
     "1.1.1" = "sha256-DfVjL7/H25bgTe1ZaL9/vRqL8Vrgl3pIz3T0e+QTK2k=";
     "1.1.0" = "sha256-+kpbCBd88sRv3vB7O1gKl6ZiKRBxXV41moiTFoaOe6E=";
     "1.0.2" = "sha256-CUhzGHJR1sUHzRLZxDtEmDJp+DF/EWKSZgWDEZSsuQI=";

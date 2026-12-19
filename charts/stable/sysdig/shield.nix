@@ -1,8 +1,9 @@
 {
   repo = "https://charts.sysdig.com";
   chart = "shield";
-  latest = "1.59.2";
+  latest = "1.59.3";
   versions = {
+    "1.59.3" = "sha256-BL46PjTXQ1TcUZIDJqzYN6LwVvAIleyqU0oCCDDs9vA=";
     "1.59.2" = "sha256-kCgAS3zLe11MKa9lVQFZKauTmEv7q9UG5yokL0gbVC8=";
     "1.59.1" = "sha256-cb1MHdP1i+2FJwPtP3TXi8R8sXMnbLYeIO0Sa/WpV3w=";
     "1.59.0" = "sha256-+DB9Gp3j/33STtYkyIQtvlAvjdwsFr8fvU+ZQIhh25Y=";

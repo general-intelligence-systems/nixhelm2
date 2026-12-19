@@ -1,8 +1,9 @@
 {
   repo = "https://charts.external-secrets.io";
   chart = "external-secrets";
-  latest = "2.15.0";
+  latest = "3.0.0";
   versions = {
+    "3.0.0" = "sha256-lP0Sk32CosJrgJsb9LHRQl+J7hDZ6f9CDUWJHzy+1Wo=";
     "2.15.0" = "sha256-7ZTUHMZ+OS6kXjcDRetJGw/cITh/Gqrvz44ubIUInh0=";
     "2.14.0" = "sha256-Cm2ekbH/UK39vyS1C1grq/p8W330KyGXTKSz+4juXjQ=";
     "2.13.0" = "sha256-9pOpbw2SmgfgAN055ouSoaE0PFvEQOurCRsD2jC8rDo=";

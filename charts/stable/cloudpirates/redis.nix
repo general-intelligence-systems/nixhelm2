@@ -1,8 +1,9 @@
 {
   repo = "oci://registry-1.docker.io/cloudpirates";
   chart = "redis";
-  latest = "0.42.7";
+  latest = "0.42.8";
   versions = {
+    "0.42.8" = "sha256-BPbaOPT0RmONhs5XnyTc6MisEDjKjQdx/51AM+Noqjo=";
     "0.42.7" = "sha256-uVff06aIx9A+A85MQ8GXNHG0SpD3WRdqaNXPVPfwEPg=";
     "0.42.6" = "sha256-cV+plmn8mdaGBtXztwWzBBYrdZ+hOcctCWt7DGr2BY8=";
     "0.42.5" = "sha256-eVwjRRCpamBy+e7a+NrTBG/0jQx4kEFmXyYNKh0crDk=";

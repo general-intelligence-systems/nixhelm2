@@ -1,8 +1,9 @@
 {
   repo = "https://kubecost.github.io/finops-agent-chart";
   chart = "finops-agent";
-  latest = "1.0.35";
+  latest = "1.0.36";
   versions = {
+    "1.0.36" = "sha256-PYstypSF3fUPjSBjeMu8cjCFidms+Gw5DxUIuJnR6cw=";
     "1.0.35" = "sha256-nDKyrqCRRQYmGDubIkeIVF0yy9ohHy7pOjUG/LyiCs4=";
     "1.0.34" = "sha256-3tn8C6lXRmi8Rqv3ajz9a9W32ezmw4owQwcFwDVg4BM=";
     "1.0.33" = "sha256-obI6Mxxg8GmLQvvjUf6ZKghA5yVgXhMy4+ZoeqZswco=";

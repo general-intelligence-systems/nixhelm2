@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-pingdom-exporter";
-  latest = "3.4.5";
+  latest = "3.5.0";
   versions = {
+    "3.5.0" = "sha256-XolOLcuHNoKQTRbvmO5eOHmXxKS0foNTeYAaHspyRCU=";
     "3.4.5" = "sha256-WRU2e2fiWvx9nb3e3De5BfVHqIHjCoV5Ie+xSoXULeM=";
     "3.4.4" = "sha256-mmTWN2ff95K9tkw20NPWe3QgL4VhAIOEui9WTeNoDZ4=";
     "3.4.3" = "sha256-A4fmZX9xRfpxWtKkCp0eRUt84NM45boI9AA24LvbMvI=";

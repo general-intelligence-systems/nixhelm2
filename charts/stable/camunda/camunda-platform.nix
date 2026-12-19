@@ -5,6 +5,7 @@
   versions = {
     "16.0.0-alpha2" = "sha256-+cFvHRCONOGMglLFc+tHqdQoiFpjoARIC6tF3m83zGQ=";
     "16.0.0-alpha1" = "sha256-VxOnEqfNQTQ7lWU7/4zYPxH5afJ17mssPq9PsZSjpt0=";
+    "15.5.0" = "sha256-3+Nu2riVS3e2zKhuDfInmMJfRBs4ubT18KHxCHjNlqs=";
     "15.4.8" = "sha256-ctr551ibki/sRE01K07lhm83YtUJC6wFdqV9fE4QWSo=";
     "15.4.7" = "sha256-UXUeWfTfEV65e7XLUGrMHCyOl3Ue3pJdIGKTAYYuZr8=";
     "15.4.6" = "sha256-kTILw/TtSWeahgshJRC4rS2SNz396VRKWApqRDgDHxQ=";

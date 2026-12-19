@@ -1,8 +1,9 @@
 {
   repo = "https://operaton.github.io/operaton-helm";
   chart = "operaton";
-  latest = "1.2.2";
+  latest = "1.2.3";
   versions = {
+    "1.2.3" = "sha256-FBVth/1l2BmmCNN3Awt85ucHTFgoIE1qTIbon/o2TPQ=";
     "1.2.2" = "sha256-BDZLmBuIwHqzVEjCLZIj85+qhCfmq3q/qCSuN+o7YCg=";
     "1.2.1" = "sha256-0p1EreGGpRnQu05e5445AnncvHKEymye7qESxbKWH80=";
     "1.2.0" = "sha256-yau8eA9Qf0Qz0Uon070CIUXpeZQuHsMsJMw1jBt+nzk=";

@@ -1,9 +1,9 @@
 {
   repo = "https://charts.rook.io/release";
   chart = "rook-ceph-cluster";
-  latest = "v1.21.4";
+  latest = "v1.21.5";
   versions = {
-    "v1.21.4" = "sha256-gwOE/lrjrefGX4nEswK/vDGYvQ2NNG6QHN2v9w42aPw=";
+    "v1.21.5" = "sha256-cBZGOHlut4Wn0E33yk0AwlnSURUubEdcsSzIKZs28rs=";
     "v1.21.0-beta.0" = "sha256-M6BIX2FQiwQsYdY8Z/sKgRRee2ZarxYF+us75xYu8V0=";
     "v1.21.0-alpha.0" = "sha256-vtIJbi2lpGQQFqa8SsZjPkXPSjC+JB3Kpvvnm2OptoY=";
     "v1.20.11" = "sha256-n0u9z+xvaC8VWA9k9ndsFZo28cJECEH8qaTA6OIibyM=";
@@ -202,6 +202,7 @@
     "v1.7.1" = "sha256-8lppjPSYMYbXULqKxsPqzsv6qNYgv6UlinHq635ccHI=";
     "v1.7.0-beta.1" = "sha256-vY04vz8latbdTK60t7CaSP1kGDJAvkKjC/MVThzcHDw=";
     "v1.7.0" = "sha256-o2S/pFjJtWgyEjmhRZomxnx/W9pcgZLkpIPDu6+IUaE=";
+    "1.21.5" = "sha256-zaNDwYVCSS1rWowQBQTpetZ0eqUF8WAUpOfKE9N27a0=";
     "1.21.4" = "sha256-t18WnyNjRD5vUitzzGqAkfkvP1QeBXmkzofkzpR6vxU=";
     "1.21.3" = "sha256-l9Getuvc4gMVXrhzGDxs5N9ZjJygUjckGJOnLNEegr8=";
     "1.21.2" = "sha256-33XTlZGq5VJHhLN5+QWpkt0nZtvPWvUcTCDQ8KI6EOw=";

@@ -1,8 +1,9 @@
 {
   repo = "https://helm.ngc.nvidia.com/nvidia";
   chart = "nim-llm";
-  latest = "2.1.5-pb7.1";
+  latest = "2.1.5-pb7.1.1";
   versions = {
+    "2.1.5-pb7.1.1" = "sha256-TxPk9luxyTGVl5EP7cql7/JBtVsP5+zVkdYvGIrdGtQ=";
     "2.1.5-pb7.1" = "sha256-D56l41lpdhOJGblk13dLRl+08QMWJrdFVjymUmoAjmU=";
     "2.1.5-pb7.0" = "sha256-+oIjh7rcSA8H/GJjOQZIog7EVtOHWSmGOriOPffsgRk=";
     "2.0.4-pb6.13.1" = "sha256-AHXEkzwtrPluXYGXAa+i3En3Dve2BaHZeuV4y5JUirg=";

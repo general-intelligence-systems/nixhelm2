@@ -1,8 +1,9 @@
 {
   repo = "https://nextcloud.github.io/helm";
   chart = "nextcloud";
-  latest = "9.4.6";
+  latest = "9.4.7";
   versions = {
+    "9.4.7" = "sha256-uV/4WVoNkFCauf41EpYaFFvd2hiYXSRTaRn0ymlh3GE=";
     "9.4.6" = "sha256-g91eFBpIOG1i1wbfEcFlrE5W042Qs7WlGooUNxCkN7c=";
     "9.4.5" = "sha256-SFjIv4lh8zSuDpp257woGhwxUMoz/iRIc7IomSewqNM=";
     "9.4.4" = "sha256-JPQPY/XOTbbRFzKO6nwPktNIjV5ZuFI5n9+nQKfEftI=";
