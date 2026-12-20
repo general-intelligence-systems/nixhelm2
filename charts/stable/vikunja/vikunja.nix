@@ -4,6 +4,7 @@
   latest = "v2.0.2";
   versions = {
     "v2.0.2" = "sha256-8LG6PE27yZROX8IcB5vxLTPc2Omz9AsDwPgqaIWoGRM=";
+    "2.7.0" = "sha256-p6Wj+e2gtmrwJec7e5HWQSOhoMeKU75Cmsex4HsBnXc=";
     "2.6.0" = "sha256-BT6puS6do5pUZPQEJnwsrIivpmURdoGPQDYHkBG7MpU=";
     "2.5.0" = "sha256-FoeVRnTaVNe+mOExv7JOj4I183UWdgl3gb7kNln6DUQ=";
     "2.4.0" = "sha256-NG3uTcQbRAf2Pmia3kW2CTEQoTYiHnl5Cu7ou9H1qaQ=";

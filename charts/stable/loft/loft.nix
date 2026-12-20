@@ -5,6 +5,7 @@
   versions = {
     "v3.4.7-rc.4" = "sha256-1udjEZCcXvKn7KXksIuTlGE43BRZlETSnK8NEJvjVV4=";
     "v3.4.7-rc.1" = "sha256-tMPWULU7jOcpAMYGGPLXei2z4M9fEqIkQF7JUeHgwns=";
+    "5.1.0-next.internal.7" = "sha256-KlqcDEaQXArDaX/5igleP8yTR++QWr7H8M80avph0RE=";
     "5.1.0-next.internal.6" = "sha256-CYbuazwk4wvmZD6F0VV75IpTgWRwcOoYa5FG29QC9EY=";
     "5.1.0-next.internal.5" = "sha256-VBdm5OuDsafnXL5dTAuC1uOJSpfTiLUhOZfLhIE3th4=";
     "5.1.0-alpha.1" = "sha256-Ne1fOET5NgGHvru7NiCVoJqDdbs4v4p2SM5Dm3jIwlo=";
