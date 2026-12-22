@@ -1,8 +1,9 @@
 {
   repo = "oci://registry.dagger.io";
   chart = "dagger-helm";
-  latest = "0.21.12";
+  latest = "1.0.0";
   versions = {
+    "1.0.0" = "sha256-Dr5oxOJwAf9K3UCWwAu/aCZ2Ci8B+6HL3dXRj6f7+q0=";
     "0.21.12" = "sha256-0rvlXWwJooqm7vxZCZMSFtjHqug0u7rB6RhgNeBUvXA=";
     "0.21.11" = "sha256-3WWhSwdhtkh3bOffj+52QTuhYyZUFepkoJ8MnRQgQOc=";
     "0.21.10" = "sha256-/ego4HsznUccjGqqlbVEsBeFDX1UU/NL7PCb2SRiUIY=";

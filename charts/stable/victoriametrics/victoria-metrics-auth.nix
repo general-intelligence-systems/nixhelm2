@@ -1,8 +1,9 @@
 {
   repo = "https://victoriametrics.github.io/helm-charts";
   chart = "victoria-metrics-auth";
-  latest = "0.48.0";
+  latest = "0.49.0";
   versions = {
+    "0.49.0" = "sha256-VPiNDMiFqejPsqEv7zS/e34Z1DImcD1zCkkjA/1gvC8=";
     "0.48.0" = "sha256-W0fkIZhUtYQOxzqpceCI3tM0+6T8x184vWdvLU5mZVg=";
     "0.47.0" = "sha256-oKtRkf/hMJmwhDmiyBPnKiDCWId0HbAJ8oJ1M+6CFCg=";
     "0.46.0" = "sha256-dn9firq9Pn8OXBQ/JigM0dU4XWVuQuLShgKQLr/TqRQ=";

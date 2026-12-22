@@ -1,8 +1,9 @@
 {
   repo = "https://charts.redpanda.com";
   chart = "connect";
-  latest = "3.2.37";
+  latest = "3.3.0";
   versions = {
+    "3.3.0" = "sha256-hgwxFCEKWYxHbZZtGdUIABObJKbPO8dAX8Fiye/FYGA=";
     "3.2.37" = "sha256-OwHRHwB8yhUCkvMZabb1Vmi6Cf8htcXfqZA7tfTeegY=";
     "3.2.36" = "sha256-EdyDLEHVNFG1Enfm1ghc8xzTgtFfWxHNIhlAeVyihb8=";
     "3.2.35" = "sha256-KvrAACshThXEfEqVlA4XT/weqHBNZCK1JayQwK1Uh6g=";
