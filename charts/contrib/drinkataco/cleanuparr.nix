@@ -1,8 +1,9 @@
 {
   repo = "https://media-servarr.shw.al/charts";
   chart = "cleanuparr";
-  latest = "0.24.3";
+  latest = "0.24.4";
   versions = {
+    "0.24.4" = "sha256-N9x5x8014tbsEvobDN9NnWQPE4JqM9N4q8IJUBbjQo0=";
     "0.24.3" = "sha256-PdBUpgBWxo4yyq4StuFUapWDyHW4zFHOyEBJvN5L/P4=";
     "0.24.2" = "sha256-ObKAbFEhkyRjEUBPuEGCY+2yOm04ElKcFjJjnQZqgTA=";
     "0.24.1" = "sha256-U/Iktb9VBjb3xh/ELoZ9zFnaTlB3GS22BhRul7LQCZI=";

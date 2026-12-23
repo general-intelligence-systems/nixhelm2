@@ -1,8 +1,9 @@
 {
   repo = "https://percona.github.io/percona-helm-charts";
   chart = "pg-db";
-  latest = "3.1.1";
+  latest = "3.1.2";
   versions = {
+    "3.1.2" = "sha256-inRCmsPptPfU32VYwry0a+upo164z6hv6ORKl6g76/4=";
     "3.1.1" = "sha256-dg5GdFD04tlcEfo2qOirEG+xBH3dHAZH0fDiCJXZ9YQ=";
     "3.1.0" = "sha256-JILnVFVKB4Luw8fVaJB41drZPcf4bKbWwHDsgb6hxx0=";
     "3.0.1" = "sha256-GfETRT/wps5WmyoDzm5rpriV7ae25EEJ1iQ3JJdHe8U=";

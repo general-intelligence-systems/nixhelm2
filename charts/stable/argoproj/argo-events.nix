@@ -1,8 +1,9 @@
 {
   repo = "https://argoproj.github.io/argo-helm";
   chart = "argo-events";
-  latest = "2.5.0";
+  latest = "2.5.1";
   versions = {
+    "2.5.1" = "sha256-akX+jqvGy2c8zXXsCa9U0NnYjFuexpJP26Cd1U/LzeY=";
     "2.5.0" = "sha256-S+nrRdv9Boa5VWV4tURqKgotXJ3ylchitpAhVdRpKWQ=";
     "2.4.30" = "sha256-2ZOriPjCaATTATOAR5IovHioww9m2tSH2aPYm2zJo9U=";
     "2.4.29" = "sha256-DyZD9tNjNUVjQ2ehhvSVPwIApsaJKmwIqTUzwXk6rKM=";

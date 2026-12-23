@@ -4,6 +4,7 @@
   latest = "3.4.0-rc.0";
   versions = {
     "3.4.0-rc.0" = "sha256-06w4NK2OLEjiJfQUoMQ+xb4s7t9Iy10WgvHLoYr8rs0=";
+    "3.3.3-rc.4" = "sha256-6eVNghdN/NLiF+O0Cd0jLluXtFF9+BeaMwkgaIno7Sc=";
     "3.3.3-rc.3" = "sha256-xpzo7DQmLdq1C+ZTioxjfxyPZmEX7e9j8r3YbsG3198=";
     "3.3.3-rc.2" = "sha256-8iWAdUPWsPHgAsKRGbG35ckQCqroBdRgfMfHVG48b/I=";
     "3.3.3-rc.1" = "sha256-ZtyO/4Woq+wAml71KduhsKoi/JrFMLYzzVfaAQkAU7E=";

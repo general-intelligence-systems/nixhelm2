@@ -1,8 +1,10 @@
 {
   repo = "https://charts.loft.sh";
   chart = "vcluster-platform";
-  latest = "5.1.0-next.internal.7";
+  latest = "5.1.0-next.internal.9";
   versions = {
+    "5.1.0-next.internal.9" = "sha256-j1aq4HVlTVrKunXePqMX4UwuV7MlDw40dzLt0DriFn4=";
+    "5.1.0-next.internal.8" = "sha256-qnwx78uEzCouJWnhgmy6YTRcBCf+2jexbnuRl92jJ1U=";
     "5.1.0-next.internal.7" = "sha256-P/+Sp8NIscAw/Gk3CMkwlxUlZoPfakSnEiUCPT3ChEI=";
     "5.1.0-next.internal.6" = "sha256-sbCPcx7S9iJI2fPufqyEHNQebTAKV2F8fMVwmt5L1kw=";
     "5.1.0-next.internal.5" = "sha256-2j1eMUTZFzq7MUpgEM7sNdA09XY2dxH61ZWrlVDnFQ8=";

@@ -1,8 +1,11 @@
 {
   repo = "https://eclipse-dirigible.github.io/dirigible";
   chart = "dirigible";
-  latest = "15.55.0";
+  latest = "15.58.0";
   versions = {
+    "15.58.0" = "sha256-dVdbxxml42KR4CsTqheGMR27uKFHzOu9QM+mtTL6UO0=";
+    "15.57.0" = "sha256-U/O9PyPHo0r/cPvLDq49LWioRCAgxFxNQxN4fi6Bsic=";
+    "15.56.0" = "sha256-AX6cfKUNtOBAnAzSQoTkl0qdyMgxtsgMp5FCoWktJZI=";
     "15.55.0" = "sha256-Z9lvBXDEGkUNYLlVY9iVY4hLHa4LyEZz+bIn2aiHWyA=";
     "15.53.0" = "sha256-C/8k6J3k8rapsUGIcmWNQYz1+8NO1fc8Y7MtxcXGG2Y=";
     "15.52.0" = "sha256-r5qqAyeZUugmjQazdqcRpNlvpY2uuIVNp527N9Mm6s8=";
