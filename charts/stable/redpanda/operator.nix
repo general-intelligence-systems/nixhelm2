@@ -10,6 +10,7 @@
     "v2.4.1" = "sha256-OtyzEYV/Cd4w0E4Vho5OfUP7zdsp4AFqJTtuKdhnX8Y=";
     "v2.3.10-24.3.14" = "sha256-mb5GtkJXs+JjsomXwcOAOIK9F+x/Fqn5w+kLRVKF+go=";
     "v2.3.9-24.3.11" = "sha256-owZj2E+Q8fQeKVABJJiSZGfHPj3fJTLq2EM9Ypom+FE=";
+    "26.3.4" = "sha256-wPRaUqO0C1D7nCvZWMw81BCSxGNMhdZWI8jC3SV+Lc4=";
     "26.3.3" = "sha256-FIk1N+y9ATpxhLStI6PtdH4tcBpDBEYgRbPXd9CxiHQ=";
     "26.3.2" = "sha256-zqKR3Kj/g8/q3ce8BKaYvbbSHeqyJloXDmd9X/YOhPA=";
     "26.3.1" = "sha256-eAbfKa+X0MdpeyblcKkI01bEngfsr2PDSlTkhQWll4Y=";

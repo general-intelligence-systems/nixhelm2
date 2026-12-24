@@ -1,8 +1,9 @@
 {
   repo = "https://charts.signoz.io";
   chart = "signoz-mcp-server";
-  latest = "1.2.0";
+  latest = "1.3.0";
   versions = {
+    "1.3.0" = "sha256-tUhgpS447YOrQ4TGSplhCxJbpXa3BBj/jtwjBCtaOHI=";
     "1.2.0" = "sha256-MKg4ZLopVOtMdgWz6U/o2lKF2HGk7FAW7UnfckEb1CQ=";
     "1.1.1" = "sha256-zyNrL1yxLjiuB4xbSmfkPs7p92XTzru9NCP7jQkcpD8=";
     "1.1.0" = "sha256-xeMDUbNTXpwm+PO+8mSSS+lYkEuHJsLSFSvd2idvsl4=";

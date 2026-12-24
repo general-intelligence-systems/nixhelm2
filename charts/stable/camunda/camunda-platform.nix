@@ -5,6 +5,7 @@
   versions = {
     "16.0.0-alpha2" = "sha256-+cFvHRCONOGMglLFc+tHqdQoiFpjoARIC6tF3m83zGQ=";
     "16.0.0-alpha1" = "sha256-VxOnEqfNQTQ7lWU7/4zYPxH5afJ17mssPq9PsZSjpt0=";
+    "15.5.1" = "sha256-TT/XpcqAr+9TWbzAUeMmyBMCMV+O/SAtk+Q/Mj1ED0Q=";
     "15.5.0" = "sha256-3+Nu2riVS3e2zKhuDfInmMJfRBs4ubT18KHxCHjNlqs=";
     "15.4.8" = "sha256-ctr551ibki/sRE01K07lhm83YtUJC6wFdqV9fE4QWSo=";
     "15.4.7" = "sha256-UXUeWfTfEV65e7XLUGrMHCyOl3Ue3pJdIGKTAYYuZr8=";
@@ -25,6 +26,7 @@
     "15.0.0-alpha2" = "sha256-uBHzTzeHH7IeH81UMoI5XUtnQve69mCatvPHGlAdLNc=";
     "15.0.0-alpha1" = "sha256-feX16Q0M0gpclYZHtbFZaXHUZ2XcPRvJQ18hxytRBrM=";
     "15.0.0" = "sha256-sRVimBSe1b3rV+aUu+zCgXPY5uutLLWSAJ/gQe2oTWM=";
+    "14.13.0" = "sha256-29Fdrf2wzh4k2fn7G6Axnv34YynXEVa+gR+xK3btFWw=";
     "14.12.7" = "sha256-A4x8pRh5+5urrD6owzURmWV+k0LBjOLAagSCdj8TxIg=";
     "14.12.6" = "sha256-RkKPNk5cyfg34+jfiZXL0k8CsFXzBsCn1sgL+qd60FY=";
     "14.12.5" = "sha256-+7IaII0nZiQc4ElmPsFHvlRcQIpIOclGLcouG8I+RRg=";
@@ -61,6 +63,7 @@
     "14.0.0-alpha2" = "sha256-BOxJsVDG0luxuiXX3f5pmpqdus6ZOWlDHrFLHFlrkAA=";
     "14.0.0-alpha1" = "sha256-4QaeJTgkMzDXDvGRsOXOaEdCdIaQDXAPF36NNNu0jDk=";
     "14.0.0" = "sha256-gCSbu1Tfy/jF8dmoecJadUJQBOxJ9/DAPTSezk5Xjw8=";
+    "13.14.12" = "sha256-niSHU7nKZmgvhdiDStzUmq5hOAgcZrNwc59mVgEC+6w=";
     "13.14.11" = "sha256-yRpeeoApdc2VcF9faBUtBlnNC+faJ7u9AD2mRXoxJzc=";
     "13.14.10" = "sha256-n2+xw0+UDOPTMfSCV1ql62QcJ8PM+1KrV6GvWXxkCIY=";
     "13.14.9" = "sha256-7CJdhoYCRpC+yTyAC3AdYQZyuSdVqEA+ehNn41RhYlc=";
@@ -125,6 +128,7 @@
     "13.0.0-alpha3" = "sha256-W+cv9Rq8LzWDteMgioSF1H3UscaIUPCXTpJz9+Jzsp0=";
     "13.0.0-alpha2" = "sha256-7sZLAaQoUmhyd1juPcgKrHUXhpwzVoYlVJL1lW5vuUs=";
     "13.0.0" = "sha256-yjNtXVa7I8nKJ25AqlNrhEtMiSUbVfp2k0QQehAbvjo=";
+    "12.14.9" = "sha256-Pl5N1fHssicNcvAxSh5RQlCq5JQGBcGqvOAwsZC1BHI=";
     "12.14.8" = "sha256-4lvG3/22SOv5c+8bh+oc5WLdhCTJf1LgIlxFSPUGaFg=";
     "12.14.7" = "sha256-o4OMEtCBZVzAheKPzPif9qhYn5+84k2IlUfvYSrqYks=";
     "12.14.6" = "sha256-9QET0J8oXQvW4CSZpu0UrG6u9FHPNQgwjx1LZDdyrzA=";

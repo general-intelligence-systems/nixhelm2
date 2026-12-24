@@ -1,8 +1,9 @@
 {
   repo = "https://percona.github.io/percona-helm-charts";
   chart = "ps-operator";
-  latest = "1.3.0";
+  latest = "1.3.1";
   versions = {
+    "1.3.1" = "sha256-62ITZ3z7FesIyWKk1QfVq0y15yBSfPcY9RMD8fezGnI=";
     "1.3.0" = "sha256-Iiob6TxNKB1fMv+zv1gHMb9lFc2Ok2RFBc9WK5mnbDY=";
     "1.2.0" = "sha256-IPlDhnjLQDLCQcrQhXobgzaiK5GBS9FI4UC1rl3wzHM=";
     "1.1.0" = "sha256-VBq6FtbkZdP2u8OAp7jXrS7/RZ6sdD/b/wldkOnQQEw=";

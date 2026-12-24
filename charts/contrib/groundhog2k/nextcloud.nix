@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "nextcloud";
-  latest = "0.22.11";
+  latest = "0.22.12";
   versions = {
+    "0.22.12" = "sha256-YQdEiyLxF61OW5GEJqI8jk63Bv0aOwF8o9OldfZK2Oo=";
     "0.22.11" = "sha256-tArLP+/bgXd4an490Rw8JzbcQYWUHAwxkyPWEYhE/sc=";
     "0.22.10" = "sha256-0FmLU9s6XudaKYQ3qj6gGw+zD6tVNCcL2O1ELY/4tTE=";
     "0.22.9" = "sha256-mW+k5TkDOvp9c5+XH1If9Nrcp8IRzH+anl9/f5ee7Wo=";
