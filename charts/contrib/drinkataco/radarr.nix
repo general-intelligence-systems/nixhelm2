@@ -1,8 +1,9 @@
 {
   repo = "https://media-servarr.shw.al/charts";
   chart = "radarr";
-  latest = "2.0.0";
+  latest = "2.1.0";
   versions = {
+    "2.1.0" = "sha256-taS+/0L2BQpd/8wv5V8QPGDpWGl95be1uzTEQaQA0Qc=";
     "2.0.0" = "sha256-vXgoT8bH5Fe4CJ6B5t5ZVH90SFRlX0P+jq7PSiOR/hw=";
     "1.15.1" = "sha256-GBtYrMFdwn3yiIcHg0ZNlLMU3vfFJHTsknwFVU8eqbI=";
     "1.15.0" = "sha256-QrwY0cX9wGIrdOyZ+38NMh5jJ3HBoADMtZoPuW3cKSA=";

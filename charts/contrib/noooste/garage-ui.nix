@@ -1,8 +1,9 @@
 {
   repo = "https://helm.noste.dev";
   chart = "garage-ui";
-  latest = "0.15.0";
+  latest = "0.15.1";
   versions = {
+    "0.15.1" = "sha256-rM5e3Hs2NBC5BHCQyllIa9tN8P6mOr6eMdOz5mRVq8k=";
     "0.15.0" = "sha256-bhX2wC2WbKTgFeOXgfsQb1gKB6tTuc4Xvu+U8AwKkqI=";
     "0.14.0" = "sha256-HsasPyB/iJsyEmYUfjt1zmA/qxVhBnMx2OxHA8IGUQI=";
     "0.13.0" = "sha256-F0GkDVj+a3eeWcX7Q2FCq5RNtZBPFbZuOAi0R5zbCw8=";

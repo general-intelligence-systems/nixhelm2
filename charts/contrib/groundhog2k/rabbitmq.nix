@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "rabbitmq";
-  latest = "2.3.11";
+  latest = "2.3.12";
   versions = {
+    "2.3.12" = "sha256-ZFUFvzREkFZpQtOAH6V7ahxw6xnjMy7QOP4RO6Q24Xg=";
     "2.3.11" = "sha256-FLDCcAA5p4R/pGzPOQfGTWZtkUYWqPn3nxYmE0UalLc=";
     "2.3.10" = "sha256-y7RrSiG9Nl2lm2xxIq6XkUI7JLAPQ7reIVoBhfh28iE=";
     "2.3.9" = "sha256-aQK/Dsb2PgVE/ZoPSCMiM46u5+0qUccmGSNCIwHPYkk=";

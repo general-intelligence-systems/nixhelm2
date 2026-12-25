@@ -1,8 +1,9 @@
 {
   repo = "https://traefik.github.io/charts";
   chart = "traefik";
-  latest = "43.3.1";
+  latest = "43.4.0";
   versions = {
+    "43.4.0" = "sha256-WnbGYuGEsnFJ65IP3v5Focwy+L1WT7qluGH1ES2qkjM=";
     "43.3.1" = "sha256-2rBGrzK2SRGrm+f1QGrv73VH9qR7ImNilnxWV3qdQUI=";
     "43.3.0" = "sha256-pj7C16sGaKWxtAJx5+nPM/+HOrZ/PzL3CMzxFlz4TvA=";
     "43.2.0" = "sha256-mGdyv5g4l9jK71u+DhsGctFKs/z1q3T/XCG+aTB62nE=";

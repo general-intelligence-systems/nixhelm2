@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "gitea";
-  latest = "0.16.9";
+  latest = "0.16.10";
   versions = {
+    "0.16.10" = "sha256-oQGdi4Qw7fTUXpH4xk8MmwjZ0qb8snK1qjJjC4hhpUU=";
     "0.16.9" = "sha256-jj4YUgGzXkNuVDGFNnQZa5y6YcWhg0yti9USHnddTCE=";
     "0.16.8" = "sha256-2QzzhBrqdlNuvNDbubHGI9gdyc/U3NH84M1FjnSA+hc=";
     "0.16.7" = "sha256-NJhD1SIsKyO4zLHEmtyTKJWte+fnDlySOdjdd4bErZk=";
