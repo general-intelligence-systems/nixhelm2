@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-mongodb-exporter";
-  latest = "4.2.0";
+  latest = "4.2.1";
   versions = {
+    "4.2.1" = "sha256-SzEFOfVwV5sOeod9C4rfaxJuKpZAlSRVuTaY+E8ECwc=";
     "4.2.0" = "sha256-JCha8iYIgalYlYGhzRhLCWc94cofIp6IN7CsOThJhCU=";
     "4.1.0" = "sha256-Whva/l80CDercdPFsA0eTFiuuZIaj5DXvECyvj8k0CU=";
     "3.23.2" = "sha256-7pCFJA6e8kCrwlO79a5/UgXeOk3QXAwXLCA+hBwX4yo=";

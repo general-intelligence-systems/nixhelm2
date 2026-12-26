@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-postgres-exporter";
-  latest = "8.4.0";
+  latest = "8.4.1";
   versions = {
+    "8.4.1" = "sha256-UFJDDICWmFW2HwrrAQPuHpj2y5kCwDPQylp3Eyik+cc=";
     "8.4.0" = "sha256-E30A+HFgHat0WsiSqOIFN7P9fwOp36tiskbFgOWcWNQ=";
     "8.3.1" = "sha256-/DdAMLtaMhfrRn8QZblY8Ikg1XM3hl09mD5t/QBRJKE=";
     "8.3.0" = "sha256-bAvcbLsQTQ2our2JdIryB2KBPPsBXTiJB1nlRG/5mAc=";
