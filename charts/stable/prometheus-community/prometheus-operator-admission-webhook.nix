@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-operator-admission-webhook";
-  latest = "0.50.2";
+  latest = "0.50.3";
   versions = {
+    "0.50.3" = "sha256-2Y2fBdVbeVG0OEjfuJcPmJ2I+CeiAZy00lxnJ/nhG1o=";
     "0.50.2" = "sha256-Sf/06p9U9aJs76B6nt/8oAY5y5mhe00Nb+Q5c+1kSPo=";
     "0.50.1" = "sha256-37l0dKKmz7iBRLULBvai1ZBoy00VF7ms8V9pr9xEgMM=";
     "0.50.0" = "sha256-uKyYz4mwzsZxdnvqnmILVeTLjhSCczxNq6JxFUXIATo=";

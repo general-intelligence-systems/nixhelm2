@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "hammond";
-  latest = "0.3.9";
+  latest = "0.3.10";
   versions = {
+    "0.3.10" = "sha256-ItTPvhky9hUMGXB8NqR+lCTSAwJLVrRZ5mTnUeOgusc=";
     "0.3.9" = "sha256-BjsjJLVH1w/DMGN2UgAR079Y9RXFpL8gUd9usAZI1tc=";
     "0.3.8" = "sha256-lUOEqxGW5SVyQcwpyWzzqpMtm3NoYg/OiK6pDCTZMV8=";
     "0.3.6" = "sha256-qET8oDMLRewInx4R4zCKAjKgMqLsGguc6IHYt6WIkyw=";

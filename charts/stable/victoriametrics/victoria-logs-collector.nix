@@ -1,8 +1,9 @@
 {
   repo = "https://victoriametrics.github.io/helm-charts";
   chart = "victoria-logs-collector";
-  latest = "0.3.11";
+  latest = "0.3.12";
   versions = {
+    "0.3.12" = "sha256-9AzZsk8945l+rmOj9BK1Kl2E/dtkjwO1GgiYwxz5J7M=";
     "0.3.11" = "sha256-UYk5I9ZZPwDW4zXMuJ3GSOg6rJU05CIrMJ8hghn8JCI=";
     "0.3.10" = "sha256-idqEkT9Pps55nEhh76aD9HcoJLZlbgLaHUROFpajZvc=";
     "0.3.9" = "sha256-PfsU4u9403xAid0vUwL1ihJnKFQhTuF9SI0Hv23xAwc=";

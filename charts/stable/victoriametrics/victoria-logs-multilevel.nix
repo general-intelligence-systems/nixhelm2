@@ -1,8 +1,9 @@
 {
   repo = "https://victoriametrics.github.io/helm-charts";
   chart = "victoria-logs-multilevel";
-  latest = "0.2.13";
+  latest = "0.2.14";
   versions = {
+    "0.2.14" = "sha256-f0KxSFDG43psLzoc0pMkF/FtMx+zVnc2wDYFUDFKDKY=";
     "0.2.13" = "sha256-Z50TGANxYokSAxV6wCQc/P09rBH7G7hb9+2dI/ETAFE=";
     "0.2.12" = "sha256-8Vh6cQuj9Jfh3uOFsi/xNFGLkVPSK1ThSb0bfiAObpM=";
     "0.2.11" = "sha256-n3iqbHgJqRq+yMSVafKmEpLyk0zAMqkN9BoUjXzk6JE=";

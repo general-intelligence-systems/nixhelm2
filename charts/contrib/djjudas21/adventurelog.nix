@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "adventurelog";
-  latest = "0.1.5";
+  latest = "0.1.6";
   versions = {
+    "0.1.6" = "sha256-AQyISUTOlKxpzKH2wXu50r9HIiGRjYMtnVr1S8e0UZ8=";
     "0.1.5" = "sha256-TeSZ95xC6II9Myj7UDXgPR5v7bgctKRDfs3Q+8OKHxY=";
     "0.1.4" = "sha256-YBGmiGIvwxEKmeyBQUGGgVR+fs6OCUuN3cVQ+OeJ2T8=";
     "0.1.3" = "sha256-/NNPGcLRBXyAahYEnTljGS8EWr+xfm5cqNSFHYsg16M=";

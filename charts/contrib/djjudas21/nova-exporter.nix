@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "nova-exporter";
-  latest = "0.1.16";
+  latest = "0.1.17";
   versions = {
+    "0.1.17" = "sha256-GBJAk8rqDsMDC+tkqibNs/UnL5nTRghwQVrRVfqRf7Y=";
     "0.1.16" = "sha256-vIy/6lPJfb9xjS/UipIldevIzLiz+mNbOZbkts7zZY8=";
     "0.1.15" = "sha256-WUqJinBdNR+ey57czto1sfSLugIQxd3idmdSN6icVWc=";
     "0.1.13" = "sha256-Uyf4WutRMCEMnQTgJdmCzSkktzgjKX6J20dvBXFT+7Q=";

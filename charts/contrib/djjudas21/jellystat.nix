@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "jellystat";
-  latest = "1.0.3";
+  latest = "1.0.4";
   versions = {
+    "1.0.4" = "sha256-TzCs1sgy5sO1jFf4S9PoqKsVmCOZTaE7zGJgzxT1PJU=";
     "1.0.3" = "sha256-agnghnQQYNflIxJjsc7N5jeV42hSgYcNMb+GbESQ7KA=";
     "1.0.2" = "sha256-nPIj68qHt9HyH/G5XSxhuFbmfVVyWBLZLc6vaUx9vQs=";
     "1.0.1" = "sha256-azwvSm978wEldusbKigrV29e6CPHpAby62BBtemWdek=";

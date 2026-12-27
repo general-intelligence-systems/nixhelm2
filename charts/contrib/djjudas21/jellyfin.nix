@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "jellyfin";
-  latest = "4.1.3";
+  latest = "4.1.4";
   versions = {
+    "4.1.4" = "sha256-lXbTHAis4F8bTiLO/qG+OdccaAWgbNGBHajpM62bmiA=";
     "4.1.3" = "sha256-REacj3kuWvTpDhGC0l+HJhh0GfvqgRrCedxo7e/wKMU=";
     "4.1.2" = "sha256-C0en7b4/68/Sqh8tauR5g9jopEa74Pc7540WUmejqpA=";
     "4.1.1" = "sha256-YsOb5GL9gWk9jFpxWVlrQcvX7BYWpdgm+EIkHiMgcoc=";

@@ -1,8 +1,10 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "navidrome";
-  latest = "6.8.8";
+  latest = "6.8.10";
   versions = {
+    "6.8.10" = "sha256-sJMPhjJRUT63+M2aPj68/mKG69uwszQYRaUCSK7u/+g=";
+    "6.8.9" = "sha256-HqcEnKZNK6o1GzPpVpV+t4RoteEtJ2mwzjBrGLs08Hs=";
     "6.8.8" = "sha256-oBVnlAM1LYXrcZG6GBQ1hPx7fVhtK7pYA8cHXTPtY0A=";
     "6.8.7" = "sha256-kSkypJsZZ7ljteIbTzhjRxXv1SgTrGg/bjRpKDSWbGk=";
     "6.8.6" = "sha256-9Fahu5IgAI6Ro8orr0dMxBv66wzP3fyBgHQANqHkDcQ=";

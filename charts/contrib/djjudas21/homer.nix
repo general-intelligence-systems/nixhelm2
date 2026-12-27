@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "homer";
-  latest = "8.2.4";
+  latest = "8.2.5";
   versions = {
+    "8.2.5" = "sha256-uQe93KH8SJrh69o0cqLYHaAog2cI0Oz2/7ut0pgZTOU=";
     "8.2.4" = "sha256-Aod0Va/rBOdHgpk2D/m3VnP0AXVzAFN6ZC49I2kvJ4I=";
     "8.2.3" = "sha256-PrCudAHj6wW54arHBbcekjydsXG1aAhoYHpT85ZLBAA=";
     "8.2.2" = "sha256-f8zjEnD9O44rLrz/0L5FVJFpvhwyqz0wQ/1hE8sh7Pc=";

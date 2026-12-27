@@ -1,8 +1,9 @@
 {
   repo = "https://djjudas21.github.io/charts";
   chart = "jump";
-  latest = "0.1.9";
+  latest = "0.1.10";
   versions = {
+    "0.1.10" = "sha256-ec7VNl3eI85guhFeGinsABvbbFVuHJe4JmocGD0UCQk=";
     "0.1.9" = "sha256-F3rwQLZvzv88ZaIK42UIICS0pU2Jy2w1XvaBU0sceOA=";
     "0.1.8" = "sha256-2MOvsh0RwQm6r67yhQt38Tvuw2G2DstTuyK/l/HlhFU=";
     "0.1.7" = "sha256-tPqGjXp2t0+WBgCAIVMrfV4l4IDSYkNzuMxrptWmZjY=";
