@@ -1,8 +1,9 @@
 {
   repo = "https://firefly-iii.github.io/kubernetes";
   chart = "firefly-iii-stack";
-  latest = "0.10.2";
+  latest = "0.10.3";
   versions = {
+    "0.10.3" = "sha256-FU4fG3FHQceeuQv2hp5vfIpAwV8y9unuS0RuL2CPK7g=";
     "0.10.2" = "sha256-ChFGARnGL2xRULN+JHQlJcZBJtrNr4tKH1jT5TfhmaM=";
     "0.10.1" = "sha256-nNR60VsGBcAF0cuNiPlZT3Y8TyrdvVeo+mAYu0V4kjE=";
     "0.10.0" = "sha256-6XPaqqlerSRqQ4hyI7ZsX5L4bRKTCh90jJs14rut3YA=";

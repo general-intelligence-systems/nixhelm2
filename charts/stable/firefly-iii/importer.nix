@@ -1,8 +1,9 @@
 {
   repo = "https://firefly-iii.github.io/kubernetes";
   chart = "importer";
-  latest = "1.6.1";
+  latest = "1.6.2";
   versions = {
+    "1.6.2" = "sha256-5yH/1PfSUDpDvs3DtrdDOgY75TjrT9+ta4nWwTi3IT4=";
     "1.6.1" = "sha256-g5cnH7BzczOeSqUtardzK94sm+GjGKuVu5Vp8+0eOS8=";
     "1.6.0" = "sha256-WFtPAW666bSUAevFtEo6kjIu4Ei4M8nkCJW/I1KZeoI=";
     "1.5.2" = "sha256-FOoAj/inzWfyoYZmXI+59cHjVRlXyXodrd91J7fMBsw=";
