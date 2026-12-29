@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-blackbox-exporter";
-  latest = "13.0.0";
+  latest = "13.0.1";
   versions = {
+    "13.0.1" = "sha256-MeBuzUfWkTWt5uRiWU8nger24zrRlU0Tfc52Q39hkeQ=";
     "13.0.0" = "sha256-FGXR0goSTXoEkrHC+0jJAD5OuuDTj0BiKcGHW1AZylU=";
     "12.1.1" = "sha256-t0KqU6K0WOZxA/JShLfxzl6i4zymY+FGoTKgnnhxHj0=";
     "12.1.0" = "sha256-iDMilsNyyHByCzx1Chx5f8yQRgTCmxwenN9/MwJbRhg=";

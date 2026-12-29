@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "alertmanager";
-  latest = "2.6.0";
+  latest = "2.6.1";
   versions = {
+    "2.6.1" = "sha256-FVWSKT+3tMy2Ku0yq5OHTuDScAs6Fpju8zNd5sB4DMw=";
     "2.6.0" = "sha256-JOD6e93MmZkTJ3siyE1A4gnWuXuq6spjj593LICk2KI=";
     "2.5.3" = "sha256-9JFJX2EB6Iv3uNR3N1koJSzVEmL/gYw00GfLokiJGaI=";
     "2.5.2" = "sha256-UhspdjKd/SA8XfSMNoMw23PJFQqNDCxCGZJuFzol1fc=";

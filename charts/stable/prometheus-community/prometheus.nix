@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus";
-  latest = "31.3.3";
+  latest = "31.3.4";
   versions = {
+    "31.3.4" = "sha256-fmgk2XDatsx1vxiW6dk4F0hDp1mAnZkYpH9u9Yz4yXo=";
     "31.3.3" = "sha256-OeM7qb9vJEcA/a/zr+HhSI9iXZjwGBOSaLmWLEU/1NE=";
     "31.3.2" = "sha256-TAW1Nj6zdpHivDGj7w96gvQsqmCrVClFa0dVqeLyvYc=";
     "31.3.1" = "sha256-TelE/3qdsVkPvHVY4P1FPUebZg4/eiznut/2OuoZ2Ow=";

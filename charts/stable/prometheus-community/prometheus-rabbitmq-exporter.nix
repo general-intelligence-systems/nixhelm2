@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-rabbitmq-exporter";
-  latest = "2.1.4";
+  latest = "2.1.5";
   versions = {
+    "2.1.5" = "sha256-Vuj/ZQKCE10DAlnunNaxcCaemqBk8FZtJYeIkWofGyI=";
     "2.1.4" = "sha256-1vEiJ7wIej3l6pOmTyi7iB33cb+Sqd/0wfBZh7kCxqw=";
     "2.1.3" = "sha256-GmKAfO62ZVE5C+HGLKc1JDqF7taWeWp1z2P482z1CQY=";
     "2.1.2" = "sha256-4jrQ0oblltkyV1cVZv7KZEuIKW8QSaJv2I1pI5U90fo=";
