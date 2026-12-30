@@ -83,6 +83,7 @@
     "0.37.0-alpha.1" = "sha256-oNUqNvIDUkRaH9MIYXJLpW/scWweSYfbjsEa+OcqlTI=";
     "0.37.0-alpha.0" = "sha256-E7YQXxhanHHrDteyCkJWj3tknpE+uqzfhawkOj4eZ1w=";
     "0.37.0" = "sha256-936muqXZeatoxXHzqxNPdlWHTXprvJLn2MI/ShBx/fw=";
+    "0.36.5-rc.3" = "sha256-aad0cwKljp4fvrS44ATWGekl+AM9i5lSSk2gIYsLCFo=";
     "0.36.5-rc.2" = "sha256-o/hF626VgaetYPYXRnWUxMWOs1kzd9hr79lFF5gN87A=";
     "0.36.5-rc.1" = "sha256-6xbKpb6Axe2Kaz/ph8vFLoSe+ljc95WV2hBxQEx0yC4=";
     "0.36.4-rc.4" = "sha256-jM6nUWEqaOMcNQp4VDBCxAj1cTuV/R+DUE/Vw4uhNJ0=";

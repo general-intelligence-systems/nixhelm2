@@ -14,6 +14,7 @@
     "1.109.2" = "sha256-aq31GZbVfNw8Z/zGcMD8WuKrdZEBJSU6vPe51dsANVg=";
     "1.109.1" = "sha256-HHJRi6p/Xf3RJATfjAcnLGJ/zHt3wySXsYzxTrGKIq4=";
     "1.109.0" = "sha256-zM9sHA7GEfb8HRUa67rdw9Yyohp3Iij4U8sYpMAgPr8=";
+    "1.108.36" = "sha256-WEz357BG+SoGgTbS2ghH6eX/D553lXHrkN0oJ+kwTg0=";
     "1.108.35" = "sha256-zbfgLxzylAtv9mK/f2p6MSHLD1nqNnhug4msSdrYCKo=";
     "1.108.34" = "sha256-r7fB4qgjVXisdDSv1EHgljHzf3hY0eHTv6iAR+eAnGg=";
     "1.108.33" = "sha256-K4b/Yur1RjNa7FSCoD5GyCg+77pBnfrYYHUiSrCTtPI=";
