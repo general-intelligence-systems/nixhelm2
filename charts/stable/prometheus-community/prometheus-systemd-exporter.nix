@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-systemd-exporter";
-  latest = "0.5.2";
+  latest = "0.5.3";
   versions = {
+    "0.5.3" = "sha256-kWbNVvUuLoh8icCozc+rBDQ8p2qU/1bl786gI8rNROw=";
     "0.5.2" = "sha256-pwIvQDDNfpIsKVTc4PLOFsB/UzeCY0XaK/h9W63u/Do=";
     "0.5.1" = "sha256-Jj5vcZ/98psrMNs93Segt50XecA8Mcm6qII2b8ptf24=";
     "0.5.0" = "sha256-3rH7MQoMrIdcvaGLkdQ7N3OaUgSoJcYHFLy1W5C3SIk=";

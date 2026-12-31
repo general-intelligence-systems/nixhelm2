@@ -3,7 +3,7 @@
   chart = "zfs-localpv";
   latest = "2.12.0-develop";
   versions = {
-    "2.12.0-develop" = "sha256-2pqdY5JFltk+TYsIjoLPjyGapPCAtZ6Xlr+fExHPZqw=";
+    "2.12.0-develop" = "sha256-mbgdVZ/VM3W5EBIQiXL+2v1lXghKvoUZvNsV0fbu5Ls=";
     "2.11.3-prerelease" = "sha256-Ej7zSBzh1W4dBpnAKAhcmg4jzhFsv1xmpsGTfTZsu/s=";
     "2.11.2-prerelease" = "sha256-zxHop5v+mEHbSk8RPIShtts5Gliubx/egBwUReD5I2Y=";
     "2.11.2" = "sha256-rDxhiwodm/wFa1wknqe3Nw3DD0f18zAdVEnJLJg6xlo=";

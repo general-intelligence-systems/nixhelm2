@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "alertmanager-snmp-notifier";
-  latest = "2.3.1";
+  latest = "2.4.0";
   versions = {
+    "2.4.0" = "sha256-vEYtB3Vapr9YHwZpM1uvcDLCRRAErN9UIetCKZ8Gy/s=";
     "2.3.1" = "sha256-5vT07vBXfV75UgQuQQcvwbOjLb5spMsPYT3Z5jyDCgs=";
     "2.3.0" = "sha256-ohjPUA+Twxpp+updYRPXJ6WqdHSFXnHONwFuwXsbmlM=";
     "2.2.1" = "sha256-kj6Ak+I0lT3uB+mZ9AGGEoAE5IzrcTUQPLZQ8UvykAY=";

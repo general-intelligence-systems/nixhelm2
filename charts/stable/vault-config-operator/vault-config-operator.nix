@@ -1,8 +1,9 @@
 {
   repo = "https://redhat-cop.github.io/vault-config-operator";
   chart = "vault-config-operator";
-  latest = "v1.0.7";
+  latest = "v1.0.8";
   versions = {
+    "v1.0.8" = "sha256-2L688T3YkkM3mM2VSLBT7oLv4t+NXYDPuaLz8IrZFh4=";
     "v1.0.7" = "sha256-X/tzQVsjyGBxvXzqX1nOq8tye/vJV3F6pWvK6Nd+2cQ=";
     "v1.0.6" = "sha256-rLQlnnieu6GFUTsDGR9op9RxDqImCXzL8OYvaxZlL8c=";
     "v1.0.5" = "sha256-k3ftyRAPM6Kt94apz2uk6ZCyDxUx/c2xM+NHMueFNxU=";

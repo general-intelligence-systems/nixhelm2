@@ -229,6 +229,7 @@
     "4.10.0-alpha.1" = "sha256-QT8AQkQ9voy8x1tzw/lTz8Qu2UIpJVSs9XaCO7Z+YJU=";
     "4.10.0-alpha.0" = "sha256-D7NkTOhSNop4R8tNiYGMZ/dxp6oPqL4GHI7zW3qvvso=";
     "4.10.0" = "sha256-eSM8ZdIxzxcOn8kqWejbspMX/wyMxEY2G5j5hvZfP6U=";
+    "4.9.9-rc.2" = "sha256-0YAn7ukgL3opCABLeatvLEsu/FFuAJ0UlGKiuAbsC88=";
     "4.9.9-rc.1" = "sha256-k5wkAnCLyOPamgilLRGyZm23BuCOBLQ/zYrDiuicATQ=";
     "4.9.8-rc.1" = "sha256-wOS7ZvxaJV7WVSLH+VPnQY4tRGGe1eGGSM7O4TYXbQM=";
     "4.9.8" = "sha256-YUSbfn+hfBRvCdlayOthyRj+n+RpCmZF7KN803gr0/A=";

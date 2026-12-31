@@ -1,8 +1,9 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "prometheus-windows-exporter";
-  latest = "0.14.2";
+  latest = "0.14.3";
   versions = {
+    "0.14.3" = "sha256-83NzMlZsr4fbtG0I2lUoodSMh243162rFbNl8yuTg04=";
     "0.14.2" = "sha256-2qbhpXx+J/djCY+PqcezvISBvQuv6BKR0xuiKDT8+2c=";
     "0.14.1" = "sha256-Td9/39vWad+VzxXOfnk6v4S6pv+2qUnY6ZWi4pipTlU=";
     "0.14.0" = "sha256-JYtMAnDvLAGLVKyx6S7wkA+qACh0mC27NQFdgWa/zYI=";

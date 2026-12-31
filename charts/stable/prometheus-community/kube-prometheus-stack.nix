@@ -1,8 +1,10 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "kube-prometheus-stack";
-  latest = "96.13.1";
+  latest = "96.14.1";
   versions = {
+    "96.14.1" = "sha256-QtnP5VLoP66VSS88cSr1QdZaORTHHlgAAHgmW+V8j54=";
+    "96.14.0" = "sha256-pCWFZ7rI2UI5Pl2yV+XUizDo2WZRTo/DMN48zFRtLwM=";
     "96.13.1" = "sha256-WUiUo7+5UUozS6Pur8YJRvx+pUZpI2n/ZceP1itc4yw=";
     "96.13.0" = "sha256-GRCUsd6+vMWb1wm4uPSVNByNxisd69KDMQHy7+XqxnA=";
     "96.12.0" = "sha256-DifLzJIdZ3CeUMwRoOZDXkde/AfjzTyruH06z4tz8cI=";
