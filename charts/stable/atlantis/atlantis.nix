@@ -1,8 +1,10 @@
 {
   repo = "https://runatlantis.github.io/helm-charts";
   chart = "atlantis";
-  latest = "7.12.0";
+  latest = "7.13.1";
   versions = {
+    "7.13.1" = "sha256-moI9s1ZZld8Bk5HKstc03HvLjPl2QWf4rEWJeY2mSao=";
+    "7.13.0" = "sha256-9Cyy88nSIOSXp66Z04pOj/PGRzOFQ9g1K12AwjA0Nfc=";
     "7.12.0" = "sha256-gKixWK77ar7FoziPoNC7S6qLf4r6QITU1CnCBM7Kks0=";
     "7.11.0" = "sha256-YNWz40ioTtsdBdQGVnJHzDYDU1YG6GDq6jiRIYknF08=";
     "7.10.0" = "sha256-x4Rx2vmSclZiQntWMa9kcmC2Z0qPPEW16R400ngj3dE=";

@@ -1,8 +1,17 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts";
   chart = "kube-prometheus-stack";
-  latest = "96.14.1";
+  latest = "97.3.1";
   versions = {
+    "97.3.1" = "sha256-SiY+TXPxERpqUu8slpYfV5cm5Rj+xI6TyUcsdgodzjA=";
+    "97.3.0" = "sha256-GhyOjLd09aeQT/CRH+gtFKheu04mFFW6hiF28iGQslI=";
+    "97.2.0" = "sha256-ySBobt83jGatYFMCi2zru0YYwLwZpj+2Vz1lWbaQURc=";
+    "97.1.0" = "sha256-B7VotbhAejtk7/j9tooqDWPRraM45rOUtu8JJtKCLuE=";
+    "97.0.3" = "sha256-f1ceBi053eA9q2FJEcaA9AgD7VgJr3TJMMkU3LQ/obI=";
+    "97.0.2" = "sha256-8SEqSVTntFB01v7nato15W/uRSffHcOulZObDlbyTLE=";
+    "97.0.1" = "sha256-9D+V9dTy+PyHHNFnlsFHNi6rV9oyJ6/UHlIKLY0YE98=";
+    "97.0.0" = "sha256-AOF3GSHS7xR9uHk3rBuoGoCJ+iLWsQ290W2UpoE7V/g=";
+    "96.14.2" = "sha256-0i9Ptn/vCnd2l1Akr9MyFNX7/GWzcQ9LcW8FAUm+lDc=";
     "96.14.1" = "sha256-QtnP5VLoP66VSS88cSr1QdZaORTHHlgAAHgmW+V8j54=";
     "96.14.0" = "sha256-pCWFZ7rI2UI5Pl2yV+XUizDo2WZRTo/DMN48zFRtLwM=";
     "96.13.1" = "sha256-WUiUo7+5UUozS6Pur8YJRvx+pUZpI2n/ZceP1itc4yw=";
