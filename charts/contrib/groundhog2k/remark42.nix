@@ -1,8 +1,9 @@
 {
   repo = "https://groundhog2k.github.io/helm-charts";
   chart = "remark42";
-  latest = "0.11.7";
+  latest = "0.11.8";
   versions = {
+    "0.11.8" = "sha256-Mu7OkSFK4jpOUcpBf1gANGRm20HNQQ2+i6AhDAmXQYs=";
     "0.11.7" = "sha256-q9hZ2HNw4eztt9Ws3POCl/MhNmvKZa5TSM4GaKRWfuw=";
     "0.11.6" = "sha256-nq9oB4UMPtdRnF/8l2IY740XMeIPSZ1nVwXZI+yFo+E=";
     "0.11.5" = "sha256-Cb7YVnHqUGna3r6L2Rg21ybrbD5B1ORL560JivNLNHo=";
